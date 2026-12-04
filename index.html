@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#173b72">
-<title>StudySaathi V11 | Class 10 CBSE</title>
+<title>StudySaathi V12 | Class 10 CBSE</title>
 <style>
 :root{--navy:#173b72;--blue:#2864c5;--bg:#f4f7fc;--ink:#17243a;--muted:#64748b;--line:#e1e8f2;--white:#fff;--green:#16865b}
 *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
@@ -33,11 +33,121 @@ footer{text-align:center;color:var(--muted);padding:28px 15px;font-size:13px}
 .hidden{display:none!important}.pill{display:inline-block;background:#eaf1ff;color:#204d91;padding:4px 9px;border-radius:20px;font-size:12px;font-weight:700}
 a{color:var(--blue)}
 .saved-mark{background:#fff7d6;border:1px solid #f0d98b;color:#725400}.task-row{display:flex;align-items:flex-start;gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}.task-row input{width:auto;margin-top:5px}.empty-state{padding:22px;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:14px}input[type="search"]{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit;margin-top:8px}@media(max-width:520px){header{padding:18px 15px}nav{gap:6px}nav button{font-size:13px;padding:8px 10px}.hero,.panel{padding:16px}}
+
+/* ===== StudySaathi V12: Premium visual refresh (content and app logic preserved) ===== */
+:root{
+ --navy:#10264b;--blue:#3567e8;--bg:#f4f7fd;--ink:#17243a;--muted:#65748b;
+ --line:#e5eaf3;--white:#fff;--green:#16865b;--gold:#f4b544;
+ --surface:#ffffff;--shadow:0 12px 34px rgba(20,42,82,.075);
+ --shadow-hover:0 18px 42px rgba(20,42,82,.13);
+}
+html{scroll-behavior:smooth}
+body{
+ background:radial-gradient(ellipse at 12% 0%,rgba(74,118,232,.10),transparent 34%),
+            radial-gradient(ellipse at 94% 16%,rgba(111,87,220,.07),transparent 30%),var(--bg);
+ color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+ letter-spacing:.005em;line-height:1.65
+}
+header{
+ position:relative;overflow:hidden;
+ background:linear-gradient(118deg,#101f43 0%,#173b72 48%,#3567e8 100%);
+ padding:22px max(18px,calc((100% - 1120px)/2)) 18px;
+ box-shadow:0 8px 28px rgba(15,35,75,.18)
+}
+header:before,header:after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+header:before{width:310px;height:310px;right:-70px;top:-205px;border:1px solid #ffffff24;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff06}
+header:after{width:170px;height:170px;right:22%;bottom:-145px;background:#ffffff0b}
+header .top,header nav{position:relative;z-index:1}
+.brand{font-size:clamp(25px,3vw,31px);font-weight:850;letter-spacing:-.7px;display:flex;align-items:center;gap:8px}
+.tag{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#e2eaff}
+header .top .tag:last-child{padding:7px 12px;border:1px solid #ffffff35;border-radius:30px;background:#ffffff12;letter-spacing:.04em}
+nav{gap:7px;margin-top:20px}
+nav button{
+ border:1px solid #ffffff2b;background:#ffffff0e;color:#f4f7ff;padding:9px 15px;
+ border-radius:12px;cursor:pointer;font:600 13px inherit;letter-spacing:.01em;
+ transition:background .2s ease,transform .2s ease,border-color .2s ease
+}
+nav button.active,nav button:hover{background:#fff;color:#173b72;border-color:#fff;transform:translateY(-1px)}
+main{max-width:1120px;margin:30px auto;padding:0 20px;min-height:60vh}
+.page{animation:pageIn .28s ease both}
+@keyframes pageIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+.hero{
+ position:relative;overflow:hidden;background:linear-gradient(135deg,#fff 0%,#f8faff 68%,#eef3ff 100%);
+ border:1px solid #e3eaf7;border-radius:24px;padding:clamp(22px,4vw,34px);
+ margin-bottom:20px;box-shadow:var(--shadow)
+}
+.hero:after{content:"";position:absolute;width:190px;height:190px;right:-70px;top:-85px;border-radius:50%;background:linear-gradient(135deg,#dce7ff99,#b8caff33);pointer-events:none}
+.hero>*{position:relative;z-index:1}
+.hero h1{font-size:clamp(27px,4.5vw,39px);line-height:1.16;letter-spacing:-1.1px;margin:10px 0 9px;color:#132b55}
+.hero p{max-width:760px;font-size:15px}
+h2{font-size:22px;letter-spacing:-.35px;color:#18345f}
+h3{font-size:17px;letter-spacing:-.2px;color:#1c355c}
+.muted{color:var(--muted)}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:17px}
+.card{
+ position:relative;background:var(--surface);border:1px solid var(--line);border-radius:19px;
+ padding:20px;box-shadow:0 5px 18px rgba(20,42,82,.045);
+ transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#cbd8f4}
+.card h3{margin:7px 0 5px;font-size:18px}
+.card p{font-size:14px}
+.subject-icon{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:15px;background:linear-gradient(145deg,#edf3ff,#e4ebff);font-size:25px}
+.card button,.primary{
+ background:linear-gradient(110deg,#285bd2,#477df1);color:#fff;border:0;padding:11px 16px;
+ border-radius:11px;cursor:pointer;font-weight:700;box-shadow:0 5px 12px #3567e82a;
+ transition:transform .18s ease,filter .18s ease,box-shadow .18s ease
+}
+.card button{margin-top:12px}
+.card button:hover,.primary:hover{filter:brightness(1.04);transform:translateY(-1px);box-shadow:0 8px 17px #3567e83b}
+button:focus-visible,input:focus-visible{outline:3px solid #8eafff;outline-offset:2px}
+.panel{
+ background:var(--surface);border:1px solid var(--line);border-radius:19px;
+ padding:22px;margin:17px 0;box-shadow:0 5px 18px rgba(20,42,82,.04)
+}
+.panel.lesson{padding:clamp(18px,3vw,30px)}
+.lesson h2{margin-top:20px;padding-bottom:9px;border-bottom:1px solid #e8edf6}
+.lesson h3{margin-top:24px}
+.note{background:linear-gradient(100deg,#edf4ff,#f6f8ff);border-left:4px solid #4778e8;padding:13px 16px;border-radius:5px 12px 12px 5px;margin:14px 0;color:#243c65}
+.pill{display:inline-flex;align-items:center;gap:6px;background:#eaf0ff;color:#2855b0;padding:6px 11px;border-radius:30px;font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase}
+input[type=text],input[type=search]{
+ padding:12px 14px;border:1px solid #dce4f0;border-radius:12px;background:#fbfcff;
+ color:var(--ink);font:inherit;transition:border-color .2s,box-shadow .2s
+}
+input[type=text]:focus,input[type=search]:focus{border-color:#7899ed;box-shadow:0 0 0 4px #3567e814;outline:none}
+input[type=search]{width:100%;margin-top:9px}
+.progressbar{height:12px;background:#e9eef7;border-radius:20px;overflow:hidden}
+.progressbar span{background:linear-gradient(90deg,#18a477,#45c69a);border-radius:20px;transition:width .35s ease}
+.question{padding:16px 0;border-bottom:1px solid #edf0f6}
+.question label{padding:8px 11px;border:1px solid #edf0f6;border-radius:10px;transition:background .15s,border-color .15s}
+.question label:hover{background:#f5f8ff;border-color:#d8e2f7}
+.feedback{font-weight:750;margin-top:9px}
+.correct{color:#12845c}.wrong{color:#bd3e43}
+.saved-mark{background:#fff7df;border:1px solid #f2dfaa;color:#785400;border-radius:9px}
+.task-row{padding:13px 3px;border-bottom:1px solid #edf0f6}
+.empty-state{padding:28px;text-align:center;color:var(--muted);background:#fbfcff;border:1px dashed #cbd6e8;border-radius:16px}
+a{color:#315fc8;text-decoration-thickness:1px;text-underline-offset:3px}
+footer{max-width:1120px;margin:30px auto 0;padding:24px 18px 32px;border-top:1px solid #e4eaf3;color:#8290a5;font-size:12px;letter-spacing:.03em}
+#progress .panel h3,#planner .panel h3{margin-top:0}
+#studentName{margin-right:8px}
+@media(max-width:650px){
+ header{padding:17px 15px 15px}
+ header .top{align-items:flex-start}
+ header .top .tag:last-child{font-size:10px;padding:6px 9px}
+ nav{display:flex;flex-wrap:nowrap;overflow-x:auto;padding:2px 1px 7px;margin-top:15px;scrollbar-width:thin}
+ nav button{white-space:nowrap;flex:0 0 auto;padding:9px 12px}
+ main{margin:20px auto;padding:0 13px}
+ .hero{border-radius:19px;padding:21px 18px}
+ .panel{padding:17px;border-radius:16px}
+ .card{padding:17px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
 </style>
 </head>
 <body>
 <header>
- <div class="top"><div><div class="brand">📘 StudySaathi</div><div class="tag">Learn • Practise • Improve | Class 10 CBSE</div></div><div class="tag">V11 • Academic session 2026–27</div></div>
+ <div class="top"><div><div class="brand">📘 StudySaathi</div><div class="tag">Learn • Practise • Improve | Class 10 CBSE</div></div><div class="tag">V12 • Premium Edition • Academic session 2026–27</div></div>
  <nav aria-label="Main navigation">
   <button class="active" data-page="home">Home</button><button data-page="subjects">Subjects</button><button data-page="saved">★ Saved</button><button data-page="planner">Study Plan</button><button data-page="quiz">Quiz</button><button data-page="progress">My Progress</button>
  </nav>
@@ -69,7 +179,7 @@ a{color:var(--blue)}
  <div class="panel"><h3>Student profile (local only)</h3><p class="muted">This is not an online account. Do not enter a password or sensitive personal information.</p><input id="studentName" type="text" placeholder="First name or nickname"><button class="primary" onclick="saveName()">Save name</button><p id="nameStatus" class="muted"></p></div>
 </section>
 </main>
-<footer>StudySaathi • Student learning project • Not affiliated with CBSE</footer>
+<footer>StudySaathi V12 • Student learning project • Not affiliated with CBSE</footer>
 <script>
 const lessons=[
 { id:"math",icon:"➗",name:"Mathematics Standard",chapter:"Complete syllabus: Chapters 1–14",body:`<h2>Mathematics Standard – Chapters 1 to 14</h2>
