@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#173b72">
-<title>StudySaathi V5 | Class 10 CBSE</title>
+<title>StudySaathi V6 | Class 10 CBSE</title>
 <style>
 :root{--navy:#173b72;--blue:#2864c5;--bg:#f4f7fc;--ink:#17243a;--muted:#64748b;--line:#e1e8f2;--white:#fff;--green:#16865b}
 *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
@@ -37,14 +37,14 @@ a{color:var(--blue)}
 </head>
 <body>
 <header>
- <div class="top"><div><div class="brand">📘 StudySaathi</div><div class="tag">Learn • Practise • Improve | Class 10 CBSE</div></div><div class="tag">V5 • Academic session 2026–27</div></div>
+ <div class="top"><div><div class="brand">📘 StudySaathi</div><div class="tag">Learn • Practise • Improve | Class 10 CBSE</div></div><div class="tag">V6 • Academic session 2026–27</div></div>
  <nav aria-label="Main navigation">
   <button class="active" data-page="home">Home</button><button data-page="subjects">Subjects</button><button data-page="quiz">Quiz</button><button data-page="progress">My Progress</button>
  </nav>
 </header>
 <main>
 <section id="home" class="page">
- <div class="hero"><span class="pill">Welcome, learner!</span><h1>Your Class 10 study space</h1><p class="muted">Six subjects in one place. Mathematics now has a complete chapter-wise revision pack; practise a quiz and track your revision on this device.</p><button class="primary" onclick="showPage('subjects')">Explore subjects →</button></div>
+ <div class="hero"><span class="pill">Welcome, learner!</span><h1>Your Class 10 study space</h1><p class="muted">Six subjects in one place. Mathematics and Science now have expanded chapter-wise study packs; practise quizzes and track your revision on this device.</p><button class="primary" onclick="showPage('subjects')">Explore subjects →</button></div>
  <div class="grid">
   <div class="card"><div class="subject-icon">📚</div><h3>6 subjects</h3><p class="muted">Maths, Science, SST, English, Hindi and IT.</p></div>
   <div class="card"><div class="subject-icon">🧠</div><h3>Practice quizzes</h3><p class="muted">Try sample questions and see explanations.</p></div>
@@ -53,12 +53,12 @@ a{color:var(--blue)}
  <div class="panel"><h2>Important note</h2><p>These are starter learning materials. Check the current CBSE 2026–27 syllabus and your school's prescribed textbooks for the complete examinable content. This site is an independent student project, not an official CBSE website.</p></div>
 </section>
 <section id="subjects" class="page hidden">
- <div class="hero"><h1>Subject Library</h1><p class="muted">Choose a subject to open its starter lesson.</p></div>
+ <div class="hero"><h1>Subject Library</h1><p class="muted">Choose a subject to open its chapter-wise learning pack.</p></div>
  <div id="subjectGrid" class="grid"></div>
 </section>
 <section id="lesson" class="page hidden"><div class="panel lesson" id="lessonContent"></div></section>
 <section id="quiz" class="page hidden">
- <div class="hero"><h1>Quick Practice Quiz</h1><p class="muted">Mixed-subject practice plus Mathematics questions covering Chapters 1–14. Choose an answer and check the explanations.</p></div>
+ <div class="hero"><h1>Quick Practice Quiz</h1><p class="muted">Mixed-subject practice plus Mathematics and Science questions. Choose an answer and check the explanations.</p></div>
  <div class="panel" id="quizContent"></div>
 </section>
 <section id="progress" class="page hidden">
@@ -70,10 +70,10 @@ a{color:var(--blue)}
 <footer>StudySaathi • Student learning project • Not affiliated with CBSE</footer>
 <script>
 const lessons=[
-{ id:"math",icon:"➗",name:"Mathematics Standard",chapter:"Complete syllabus: Chapters 1–14",body:`<h2>Mathematics Standard – Chapters 1 to 5</h2>
+{ id:"math",icon:"➗",name:"Mathematics Standard",chapter:"Complete syllabus: Chapters 1–14",body:`<h2>Mathematics Standard – Chapters 1 to 14</h2>
 <p><b>Complete Mathematics Standard revision pack:</b> all 14 NCERT chapter headings, key concepts, formulae, solved examples and board-style practice.</p>
 <p class="muted">The topic coverage is aligned to the CBSE Class X Mathematics 2026–27 curriculum. The order below follows the NCERT textbook chapter sequence.</p>
-<div class="note"><b>CBSE 2026–27 focus:</b> This pack follows the first five chapters in the Class 10 Mathematics syllabus. Use your prescribed NCERT textbook and teacher's instructions for the final scope.</div>
+<div class="note"><b>CBSE 2026–27 focus:</b> This pack follows the Class 10 Mathematics syllabus. Use your prescribed NCERT textbook and teacher's instructions for the final scope.</div>
 
 <h3>Chapter 1 – Real Numbers</h3>
 <ul>
@@ -292,7 +292,226 @@ const lessons=[
 <li>Can you show all working steps clearly in board-style questions?</li>
 </ol>
 <p class="muted"><b>Recommended study order:</b> Learn one chapter → practise NCERT examples → solve exercise questions → revise the formula strip → attempt the Mathematics quiz. Use your teacher's instructions and the official CBSE syllabus for final exam scope.</p>`},
-{ id:"science",icon:"🧪",name:"Science",chapter:"Chemical Reactions and Equations",body:`<h2>Chemical Reactions and Equations</h2><p>A chemical reaction is a process in which one or more substances change into new substances with different properties.</p><h3>1. Writing equations</h3><p>Reactants are written on the left and products on the right. An arrow shows the direction of the reaction.</p><div class="note"><b>Example:</b> 2Mg + O₂ → 2MgO. Magnesium reacts with oxygen to form magnesium oxide.</div><h3>2. Why balance an equation?</h3><p>A chemical equation must be balanced because atoms are neither created nor destroyed in a chemical reaction. The number of atoms of each element must be equal on both sides.</p><h3>3. Common types</h3><ul><li>Combination: two or more reactants form one product.</li><li>Decomposition: one compound breaks into simpler substances.</li><li>Displacement: a more reactive element displaces a less reactive one.</li><li>Double displacement: ions are exchanged between compounds.</li><li>Oxidation and reduction: processes involving gain or loss of oxygen or hydrogen, or electron transfer.</li></ul><div class="note"><b>Study tip:</b> Practise balancing equations by changing coefficients, never the chemical formula subscripts.</div>`},
+{ id:"science",icon:"🧪",name:"Science",chapter:"Complete syllabus: Chapters 1–13",body:`<h2>Science – Complete Chapter-wise Study Pack</h2>
+<p><b>StudySaathi V6:</b> Simple-English revision notes for all 13 NCERT Science chapters, with key terms, equations, formulae, solved examples, board-style practice and a practical-work checklist.</p>
+<div class="note"><b>CBSE 2026–27 syllabus note:</b> The official syllabus gives 25 marks to Chemical Substances, 25 to World of Living, 12 to Natural Phenomena, 13 to Effects of Current and 5 to Our Environment (80 theory marks). Periodic Classification, Evolution, and Motor/Electromagnetic Induction/Generator are listed for formative learning, not the year-end examination. Heredity is included in the official formative-only note. Check your teacher's instructions and the official syllabus before final revision.</div>
+
+<h3>Chapter 1 – Chemical Reactions and Equations</h3>
+<ul>
+<li>A <b>chemical reaction</b> changes reactants into new substances called products. Signs may include a colour change, gas formation, temperature change or precipitate formation.</li>
+<li>A <b>balanced chemical equation</b> has the same number of atoms of each element on both sides. Balance by changing coefficients, never the small formula subscripts.</li>
+<li><b>Combination:</b> two or more reactants form one product. Example: 2Mg + O₂ → 2MgO.</li>
+<li><b>Decomposition:</b> one compound breaks into simpler substances. Example: CaCO₃ → CaO + CO₂ (on heating).</li>
+<li><b>Displacement:</b> a more reactive element displaces a less reactive element. Example: Fe + CuSO₄ → FeSO₄ + Cu.</li>
+<li><b>Double displacement:</b> ions are exchanged. Example: Na₂SO₄ + BaCl₂ → BaSO₄↓ + 2NaCl.</li>
+<li><b>Oxidation:</b> gain of oxygen or loss of hydrogen; <b>reduction:</b> loss of oxygen or gain of hydrogen. Both can occur together in a redox reaction.</li>
+<li><b>Exothermic:</b> releases heat; <b>endothermic:</b> absorbs energy.</li>
+</ul>
+<div class="note"><b>Solved example:</b> Balance H₂ + O₂ → H₂O. Put 2 before H₂O to balance oxygen, then 2 before H₂. Balanced: 2H₂ + O₂ → 2H₂O.</div>
+<p><b>One-shot recall:</b> Learn the four reaction types, identify oxidation/reduction, and check atoms on both sides.</p>
+<p><b>Board practice:</b> Balance a reaction; classify a reaction; identify the oxidised and reduced substances; explain why a chemical equation must be balanced.</p>
+
+<h3>Chapter 2 – Acids, Bases and Salts</h3>
+<ul>
+<li>In aqueous solution, acids furnish H⁺ ions and bases furnish OH⁻ ions. Acids turn blue litmus red; bases turn red litmus blue.</li>
+<li><b>Indicators:</b> litmus, turmeric, phenolphthalein and methyl orange help identify acidic/basic solutions.</li>
+<li><b>Neutralisation:</b> acid + base → salt + water. Example: HCl + NaOH → NaCl + H₂O.</li>
+<li>Acids react with many metals to form a salt and hydrogen gas; acids react with metal carbonates/hydrogen carbonates to form salt, water and carbon dioxide.</li>
+<li><b>pH scale:</b> below 7 acidic, 7 neutral, above 7 basic. The lower the pH, the more acidic the solution. The logarithmic definition is not required.</li>
+<li><b>Important salts:</b> baking soda NaHCO₃; washing soda Na₂CO₃·10H₂O; bleaching powder CaOCl₂; plaster of Paris CaSO₄·½H₂O.</li>
+<li><b>Uses:</b> baking soda in baking/antacids; washing soda for cleaning and softening hard water; bleaching powder for disinfection/bleaching; POP for casts and moulds.</li>
+</ul>
+<div class="note"><b>Solved example:</b> HCl + NaOH → NaCl + H₂O is a neutralisation reaction because an acid and a base form salt and water.</div>
+<p><b>One-shot recall:</b> Memorise indicator changes, pH meaning, common salt formulae, preparation ideas and everyday uses.</p>
+<p><b>Board practice:</b> Explain why tooth decay begins below a certain pH; compare acids and bases; write equations for neutralisation and carbonate reactions.</p>
+
+<h3>Chapter 3 – Metals and Non-metals</h3>
+<ul>
+<li>Metals are generally lustrous, malleable, ductile, sonorous and good conductors. Non-metals are generally brittle (when solid) and poor conductors, with exceptions.</li>
+<li><b>Reactivity series:</b> K, Na, Ca, Mg, Al, Zn, Fe, Pb, (H), Cu, Hg, Ag, Au. A more reactive metal can displace a less reactive metal from its salt solution.</li>
+<li>Metals react with oxygen to form metal oxides; many metal oxides are basic, while some are amphoteric (react with both acids and bases).</li>
+<li><b>Ionic compounds</b> form by transfer of electrons. They generally have high melting/boiling points and conduct electricity when molten or dissolved in water, not usually as solids.</li>
+<li><b>Mineral:</b> naturally occurring substance; <b>ore:</b> mineral from which a metal can be extracted profitably.</li>
+<li>Basic extraction ideas: concentration of ore, conversion to oxide (by roasting/calcination where appropriate), and reduction. Highly reactive metals are extracted by electrolysis.</li>
+<li><b>Corrosion:</b> gradual damage to metals by air/moisture (rusting of iron). Prevention includes painting, oiling, galvanising and alloying.</li>
+</ul>
+<div class="note"><b>Solved example:</b> Zinc displaces copper from copper sulphate because zinc is more reactive: Zn + CuSO₄ → ZnSO₄ + Cu.</div>
+<p><b>One-shot recall:</b> Know the reactivity series, electron transfer in ionic bonding, properties of ionic compounds and corrosion prevention.</p>
+<p><b>Board practice:</b> Explain why ionic compounds conduct when molten; predict displacement reactions; compare metals/non-metals; describe basic metal extraction.</p>
+
+<h3>Chapter 4 – Carbon and its Compounds</h3>
+<ul>
+<li>Carbon has valency 4 and forms strong covalent bonds. <b>Catenation</b> is its ability to form chains, branches and rings with other carbon atoms.</li>
+<li><b>Saturated hydrocarbons</b> have only single carbon-carbon bonds (alkanes); <b>unsaturated</b> hydrocarbons contain double (alkenes) or triple (alkynes) bonds.</li>
+<li>Homologous series: same functional group and general formula; successive members differ by –CH₂– (14 u) and show similar chemical properties.</li>
+<li>Functional groups include halo (–Cl/–Br), alcohol (–OH), aldehyde (–CHO) and ketone (>C=O). Learn basic naming of alkanes, alkenes, alkynes and compounds with these groups.</li>
+<li><b>Combustion:</b> carbon compounds burn in oxygen to release heat. <b>Oxidation:</b> addition of oxygen; <b>addition:</b> hydrogen adds to unsaturated compounds; <b>substitution:</b> one atom/group replaces another.</li>
+<li><b>Ethanol:</b> an alcohol; useful as a solvent and fuel. <b>Ethanoic acid:</b> a carboxylic acid; present in vinegar and reacts with sodium hydrogen carbonate to release CO₂.</li>
+<li>Soaps have a hydrophilic head and hydrophobic tail; they form micelles to lift oily dirt. Detergents work better than soaps in hard water.</li>
+</ul>
+<div class="note"><b>Solved example:</b> Ethene (C₂H₄) is unsaturated because it has a C=C double bond. It can undergo an addition reaction with hydrogen to form ethane (C₂H₆) in the presence of a suitable catalyst.</div>
+<p><b>One-shot recall:</b> Carbon forms four covalent bonds; identify saturated/unsaturated structures, homologous series and functional groups.</p>
+<p><b>Board practice:</b> Explain catenation; distinguish ethanol and ethanoic acid; compare soap and detergent; name simple carbon compounds.</p>
+
+<h3>Chapter 5 – Life Processes</h3>
+<ul>
+<li><b>Life processes</b> maintain an organism: nutrition, respiration, transport and excretion.</li>
+<li><b>Autotrophic nutrition:</b> green plants make food by photosynthesis: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (sunlight and chlorophyll).</li>
+<li><b>Human digestion:</b> mouth (salivary amylase), stomach (acid and enzymes), small intestine (bile, pancreatic and intestinal enzymes; absorption by villi), large intestine (water absorption).</li>
+<li><b>Respiration:</b> breakdown of food to release energy. Aerobic respiration uses oxygen; anaerobic respiration occurs without oxygen and releases less energy.</li>
+<li><b>Transport in humans:</b> heart, blood and blood vessels. Arteries carry blood away from the heart; veins carry it towards the heart; capillaries allow exchange. Double circulation keeps oxygenated and deoxygenated blood largely separate.</li>
+<li><b>Transport in plants:</b> xylem carries water/minerals; phloem transports food. Transpiration helps pull water upward.</li>
+<li><b>Excretion:</b> kidneys filter blood. Nephrons are the functional units; useful substances are selectively reabsorbed and urine is formed.</li>
+</ul>
+<div class="note"><b>Solved example:</b> If the left ventricle pumps oxygen-rich blood into the aorta, it is entering systemic circulation and is carried to body tissues.</div>
+<p><b>One-shot recall:</b> Revise the photosynthesis equation, digestive enzymes, aerobic/anaerobic respiration, heart flow, xylem/phloem and nephron.</p>
+<p><b>Board practice:</b> Explain double circulation; compare arteries and veins; describe urine formation; explain how stomata help gas exchange.</p>
+
+<h3>Chapter 6 – Control and Coordination</h3>
+<ul>
+<li>Coordination allows organisms to respond to changes. In animals, the nervous system uses electrical impulses; the endocrine system uses hormones carried by blood.</li>
+<li><b>Neuron:</b> dendrites receive signals, cell body processes them, and axon carries impulses away. A synapse is the junction between neurons.</li>
+<li><b>Reflex action:</b> quick, automatic response. A reflex arc commonly follows receptor → sensory neuron → spinal cord/interneuron → motor neuron → effector.</li>
+<li><b>Brain:</b> cerebrum (thinking/voluntary actions), cerebellum (balance/coordination), medulla (involuntary functions).</li>
+<li><b>Plant movements:</b> tropisms are directional growth responses. Phototropism responds to light; geotropism to gravity; hydrotropism to water; thigmotropism to touch.</li>
+<li><b>Plant hormones:</b> auxin, gibberellin, cytokinin and abscisic acid have roles in growth and responses.</li>
+<li><b>Animal hormones:</b> insulin regulates blood glucose; thyroxine helps regulate metabolism; adrenaline prepares the body for emergencies; growth hormone supports growth.</li>
+</ul>
+<div class="note"><b>Solved example:</b> A shoot bending towards light is positive phototropism. Auxin redistribution helps cells on the shaded side elongate more.</div>
+<p><b>One-shot recall:</b> Learn neuron parts, reflex arc, main brain functions, tropisms and the functions of key hormones.</p>
+<p><b>Board practice:</b> Draw and label a neuron; explain reflex action; compare nervous and hormonal control; explain phototropism.</p>
+
+<h3>Chapter 7 – How do Organisms Reproduce?</h3>
+<ul>
+<li>Reproduction produces new individuals and helps continue a species. It may be <b>asexual</b> (one parent, no fusion of gametes) or <b>sexual</b> (fusion of male and female gametes).</li>
+<li>Asexual methods include fission, budding, fragmentation, regeneration, spore formation and vegetative propagation.</li>
+<li>Sexual reproduction in flowering plants involves pollination, pollen tube growth, fertilisation, seed and fruit formation.</li>
+<li>In humans, testes produce sperms and testosterone; ovaries produce ova and hormones. Fertilisation usually occurs in the oviduct; the embryo implants in the uterus.</li>
+<li><b>Reproductive health:</b> includes informed choices, hygiene, consent, safe practices, family planning and access to reliable healthcare. Condoms can reduce the risk of sexually transmitted infections including HIV and can help prevent pregnancy.</li>
+<li>HIV affects the immune system. It is not spread by casual contact such as sharing food, shaking hands or sitting together.</li>
+</ul>
+<div class="note"><b>Compare:</b> Asexual reproduction is usually faster and produces less variation; sexual reproduction combines genetic material from two parents and creates variation.</div>
+<p><b>One-shot recall:</b> Learn examples of asexual reproduction, flower reproductive parts, fertilisation and the role of reproductive health.</p>
+<p><b>Board practice:</b> Compare sexual and asexual reproduction; explain pollination and fertilisation; label the main parts of the human reproductive systems from the textbook.</p>
+
+<h3>Chapter 8 – Heredity (Formative learning)</h3>
+<div class="note"><b>Assessment note:</b> The CBSE 2026–27 teacher note groups Heredity and Evolution among topics not assessed in the year-end examination. Study it for understanding, school activities and portfolio work; follow your teacher's instructions.</div>
+<ul>
+<li><b>Heredity</b> is the transfer of traits from parents to offspring. Genes are units of inheritance made of DNA and located on chromosomes.</li>
+<li>Traits may be dominant or recessive. A dominant trait can appear when one copy of its allele is present; a recessive trait appears when both alleles are recessive.</li>
+<li>Mendel studied inheritance using pea plants. In a simple monohybrid cross Tt × Tt, the possible genotypes are TT, Tt, Tt and tt; the genotype ratio is 1:2:1 and the phenotype ratio is commonly 3:1 when T is completely dominant.</li>
+<li>In humans, the egg carries an X chromosome; sperm may carry X or Y. The combination at fertilisation is typically XX or XY. Neither parent should be blamed for a child's sex.</li>
+</ul>
+<p><b>One-shot recall:</b> Distinguish inherited and acquired traits; understand genes, alleles, chromosomes and simple Mendelian ratios.</p>
+<p><b>Practice:</b> Draw a simple monohybrid cross and explain the difference between genotype and phenotype.</p>
+
+<h3>Chapter 9 – Light: Reflection and Refraction</h3>
+<ul>
+<li><b>Reflection:</b> angle of incidence equals angle of reflection; the incident ray, reflected ray and normal lie in one plane.</li>
+<li>Spherical mirrors: concave mirrors converge parallel rays; convex mirrors diverge them. Learn pole (P), centre of curvature (C), principal axis, focus (F) and focal length (f).</li>
+<li><b>Mirror formula:</b> 1/f = 1/v + 1/u. <b>Magnification:</b> m = hᵢ/hₒ = −v/u. Use the Cartesian sign convention.</li>
+<li><b>Refraction:</b> bending of light when it passes between media because its speed changes. Snell's law: n₁ sin i = n₂ sin r. Refractive index n = c/v for a medium.</li>
+<li>Convex lenses converge parallel rays; concave lenses diverge them. <b>Lens formula:</b> 1/f = 1/v − 1/u. <b>Magnification:</b> m = hᵢ/hₒ = v/u.</li>
+<li><b>Power:</b> P = 1/f (f in metres), unit dioptre (D). Converging lens has positive power; diverging lens has negative power.</li>
+<li>For this syllabus, mirror and lens formula derivations are not required. Practise ray diagrams and use the sign convention carefully.</li>
+</ul>
+<div class="note"><b>Solved example:</b> A lens has focal length +0.5 m. Its power is P=1/0.5=+2 D, so it is a converging (convex) lens.</div>
+<p><b>One-shot recall:</b> Memorise the mirror/lens formulae, magnification, power and the ray rules for concave/convex mirrors and lenses.</p>
+<p><b>Board practice:</b> Draw ray diagrams; calculate image distance or focal length; explain refraction and refractive index.</p>
+
+<h3>Chapter 10 – The Human Eye and the Colourful World</h3>
+<ul>
+<li>The eye lens focuses light on the retina. The ciliary muscles change its curvature and focal length; this is accommodation.</li>
+<li><b>Myopia:</b> distant objects look blurred; corrected using a concave lens. <b>Hypermetropia:</b> nearby objects look blurred; corrected using a convex lens. <b>Presbyopia:</b> age-related reduction in accommodation; may require suitable corrective lenses.</li>
+<li>A prism refracts different colours by different amounts. White light splits into a spectrum; this is <b>dispersion</b>.</li>
+<li><b>Scattering:</b> shorter wavelengths are generally scattered more strongly than longer wavelengths. This explains the blue appearance of the sky.</li>
+<li>Applications of scattering and dispersion in daily life are included; colour of the Sun at sunrise and sunset is excluded from the listed assessment scope.</li>
+</ul>
+<div class="note"><b>One-shot recall:</b> Myopia → concave lens; hypermetropia → convex lens; prism → dispersion; shorter wavelengths scatter more.</div>
+<p><b>Board practice:</b> Draw and explain vision defects and their correction; describe accommodation; explain dispersion and scattering.</p>
+
+<h3>Chapter 11 – Electricity</h3>
+<ul>
+<li><b>Current:</b> I = Q/t, measured in ampere (A). <b>Potential difference:</b> V = W/Q, measured in volt (V).</li>
+<li><b>Ohm's law:</b> V = IR at constant temperature. Resistance R = V/I, measured in ohm (Ω).</li>
+<li>Resistance depends on length, area of cross-section, material and temperature. R = ρl/A, where ρ is resistivity.</li>
+<li><b>Series:</b> same current; Rₛ = R₁ + R₂ + … . <b>Parallel:</b> same potential difference; 1/Rₚ = 1/R₁ + 1/R₂ + … .</li>
+<li><b>Heating effect:</b> H = I²Rt. <b>Electric power:</b> P = VI = I²R = V²/R. Electrical energy = P × time; commercial unit is kWh.</li>
+</ul>
+<div class="note"><b>Solved example:</b> A 6 Ω resistor is connected across 12 V. Current I=V/R=12/6=2 A. Power P=VI=12×2=24 W.</div>
+<p><b>One-shot recall:</b> Keep units consistent; series adds resistance; parallel lowers equivalent resistance; learn P, V, I, R relations.</p>
+<p><b>Board practice:</b> Calculate current, resistance, power and energy; compare series and parallel circuits; interpret a V-I graph.</p>
+
+<h3>Chapter 12 – Magnetic Effects of Electric Current</h3>
+<ul>
+<li>A current-carrying conductor produces a magnetic field. Magnetic field lines form closed curves; outside a bar magnet they go from north to south.</li>
+<li>Field around a straight current-carrying wire forms concentric circles. The right-hand thumb rule gives the field direction.</li>
+<li>A circular coil or solenoid produces a magnetic field; a solenoid's field resembles that of a bar magnet and can act as an electromagnet with a suitable core.</li>
+<li>A current-carrying conductor in a magnetic field experiences a force. <b>Fleming's left-hand rule:</b> forefinger = field, middle finger = current, thumb = force/motion (held mutually perpendicular).</li>
+<li><b>Direct current (DC)</b> flows in one direction. <b>Alternating current (AC)</b> periodically changes direction; its frequency is measured in hertz (Hz). AC is convenient for transmission over long distances.</li>
+<li>Domestic circuits use live, neutral and earth wires, a fuse/MCB and suitable earthing. Never experiment with mains electricity; study household safety conceptually and under teacher/adult supervision.</li>
+</ul>
+<div class="note"><b>Formative-only topics:</b> Electric motor, electromagnetic induction and electric generator are included for learning activities but not year-end assessment according to the 2026–27 syllabus note.</div>
+<p><b>One-shot recall:</b> Right-hand thumb rule → field around wire; Fleming's left-hand rule → force direction; know AC/DC and domestic safety devices.</p>
+<p><b>Board practice:</b> Draw field patterns; state the right-hand thumb rule; explain the force on a current-carrying conductor; compare AC and DC.</p>
+
+<h3>Chapter 13 – Our Environment</h3>
+<ul>
+<li>An <b>ecosystem</b> includes living (biotic) and non-living (abiotic) components interacting with one another.</li>
+<li>Producers make food; consumers obtain food from other organisms; decomposers break down dead matter and recycle nutrients.</li>
+<li>A <b>food chain</b> shows transfer of food/energy. A food web is a network of connected food chains. Only a small fraction (about 10%) of energy generally passes to the next trophic level.</li>
+<li>Biological magnification is the increase in concentration of certain harmful, non-biodegradable chemicals at higher trophic levels.</li>
+<li><b>Biodegradable</b> substances can be broken down by microorganisms; <b>non-biodegradable</b> substances persist for long periods.</li>
+<li>Environmental problems include waste accumulation, air/water pollution and ozone layer depletion. The ozone layer absorbs much harmful ultraviolet radiation; certain chemicals such as CFCs damage it.</li>
+<li>Reduce, reuse, recycle, segregation and responsible disposal help manage waste.</li>
+</ul>
+<div class="note"><b>Solved example:</b> In grass → grasshopper → frog → snake, grass is the producer and each arrow shows the direction of energy transfer.</div>
+<p><b>One-shot recall:</b> Learn trophic levels, 10% law, decomposers, biodegradable/non-biodegradable waste and ozone protection.</p>
+<p><b>Board practice:</b> Draw a food chain; explain biological magnification; compare biodegradable and non-biodegradable waste; suggest ways to reduce waste.</p>
+
+<h3>Supplementary formative topic – Periodic Classification</h3>
+<p>Study the historical development of element classification: Döbereiner's triads, Newlands' law of octaves, Mendeleev's periodic table and the modern periodic table. In the modern table, elements are arranged by increasing atomic number. Across a period, metallic character generally decreases; down a group, it generally increases. This topic is formative-only in the 2026–27 syllabus.</p>
+
+<h3>Science formula and equation strip</h3>
+<div class="note">
+<b>Photosynthesis:</b> 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (light, chlorophyll)<br>
+<b>Current:</b> I=Q/t; V=W/Q; V=IR<br>
+<b>Resistance:</b> R=ρl/A; series R=R₁+R₂; parallel 1/R=1/R₁+1/R₂<br>
+<b>Power:</b> P=VI=I²R=V²/R; H=I²Rt; energy=P×time<br>
+<b>Mirrors:</b> 1/f=1/v+1/u; m=−v/u<br>
+<b>Lenses:</b> 1/f=1/v−1/u; m=v/u; P=1/f (f in metres)<br>
+<b>Refractive index:</b> n=c/v
+</div>
+
+<h3>Practical-work checklist</h3>
+<p>These are syllabus practicals to learn with the school laboratory manual. Perform experiments only in the school laboratory under teacher supervision.</p>
+<ol>
+<li>Use pH paper/universal indicator to compare listed acidic, basic and neutral samples.</li>
+<li>Observe and classify examples of combination, decomposition, displacement and double-displacement reactions.</li>
+<li>Compare the action of Zn, Fe, Cu and Al on selected salt solutions to infer relative reactivity.</li>
+<li>Study the V-I relationship for a resistor and plot a graph.</li>
+<li>Determine equivalent resistance for two resistors in series and parallel.</li>
+<li>Prepare a temporary leaf-peel mount to observe stomata.</li>
+<li>Demonstrate that carbon dioxide is released during respiration.</li>
+<li>Study selected properties of ethanoic acid and its reaction with sodium hydrogen carbonate.</li>
+<li>Compare the cleaning action of soap in soft and hard water.</li>
+<li>Determine focal length of a concave mirror and a convex lens using a distant object.</li>
+<li>Trace a ray through a rectangular glass slab and compare incidence, refraction and emergence angles.</li>
+<li>Observe prepared slides showing binary fission in Amoeba and budding in yeast/Hydra.</li>
+<li>Trace light through a glass prism.</li>
+<li>Identify parts of a dicot seed embryo.</li>
+</ol>
+
+<h3>Science board-exam answer checklist</h3>
+<ul>
+<li>Define the key term before explaining it.</li>
+<li>Write balanced chemical equations with state symbols when required.</li>
+<li>Draw neat, labelled diagrams for biology and ray/circuit questions.</li>
+<li>Show formula, substitution, calculation and unit in numericals.</li>
+<li>For case-based questions, use the information in the passage and connect it to the concept.</li>
+<li>Practise knowledge, application and analysis questions; the official paper design includes all three.</li>
+</ul>
+<p><b>Suggested study order:</b> Read one chapter → make a one-page summary → practise textbook questions → attempt the Science MCQs in Quiz → revise mistakes.</p>`},
 { id:"sst",icon:"🌍",name:"Social Science",chapter:"Nationalism in India",body:`<h2>Nationalism in India</h2><p>After the First World War, many Indians opposed colonial policies and demanded self-government. Mahatma Gandhi introduced the idea of satyagraha as a method of non-violent resistance.</p><h3>1. The Rowlatt Act (1919)</h3><p>The Act allowed detention without trial. It caused widespread opposition.</p><h3>2. Jallianwala Bagh</h3><p>On 13 April 1919, people gathered at Jallianwala Bagh in Amritsar. General Dyer ordered troops to fire on the crowd. The event deeply shocked the country.</p><h3>3. Non-Cooperation Movement</h3><p>Launched in 1920, it encouraged people to surrender titles, boycott foreign goods and withdraw from colonial institutions. It was withdrawn in 1922 after the Chauri Chaura incident.</p><h3>4. Civil Disobedience Movement</h3><p>In 1930 Gandhi began the Salt March from Sabarmati Ashram to Dandi to challenge the British salt law.</p><div class="note"><b>Board preparation:</b> Learn causes, methods, participation of different social groups and the limits of the movements from your prescribed NCERT chapter.</div>`},
 { id:"english",icon:"📖",name:"English Language & Literature",chapter:"A Letter to God",body:`<h2>A Letter to God – Starter lesson</h2><p><b>Author:</b> Gregorio López y Fuentes.</p><p>The story centres on Lencho, a farmer whose crop is destroyed by a hailstorm. He has strong faith and writes a letter to God asking for money to help his family.</p><h3>Key ideas</h3><ul><li>Faith and hope during hardship.</li><li>Kindness and generosity of the post office employees.</li><li>Irony: Lencho trusts God completely but misunderstands the people who help him.</li></ul><h3>Vocabulary</h3><ul><li><b>Hailstones:</b> balls of ice that fall from clouds.</li><li><b>Intimately:</b> closely or in detail.</li><li><b>Plague:</b> something that causes great trouble.</li></ul><div class="note"><b>Practice:</b> Explain how the postmaster helps Lencho and why Lencho calls the employees “a bunch of crooks”. Write in your own words.</div>`},
 { id:"hindi",icon:"🪷",name:"Hindi Course A",chapter:"सूरदास के पद",body:`<h2>सूरदास के पद – आरंभिक अध्ययन</h2><p><b>कवि:</b> सूरदास। वे भक्तिकाल की कृष्णभक्ति शाखा के प्रमुख कवि माने जाते हैं।</p><h3>मुख्य अध्ययन बिंदु</h3><ul><li>कृष्ण के बालरूप और बाल-लीलाओं का चित्रण।</li><li>वात्सल्य भाव और भक्ति भावना।</li><li>ब्रजभाषा की मधुरता और सरल अभिव्यक्ति।</li></ul><h3>उत्तर लिखने का तरीका</h3><p>प्रसंग, भावार्थ और काव्य-सौंदर्य को अलग-अलग समझें। पाठ्यपुस्तक के निर्धारित पदों के आधार पर ही उद्धरण और उत्तर तैयार करें।</p><div class="note"><b>ध्यान दें:</b> यह परिचयात्मक सामग्री है। अपने वर्तमान Course A पाठ्यक्रम में निर्धारित पदों और हटाए गए अंशों की जाँच अवश्य करें।</div>`},
@@ -334,14 +553,42 @@ const questions=[
 {q:"The curved surface area of a cylinder is:",o:["πr²h","2πrh","2πr²","πrl"],a:1,e:"Curved surface area of a right circular cylinder is 2πrh."},
 {q:"In the section formula, a point divides AB internally in ratio m:n. Its x-coordinate is:",o:["(mx₁+nx₂)/(m+n)","(mx₂+nx₁)/(m+n)","x₁+x₂","(x₂−x₁)/2"],a:1,e:"For A(x₁,y₁), B(x₂,y₂), internal ratio m:n gives x=(mx₂+nx₁)/(m+n)."},
 {q:"If the radius of a circle is doubled, its area becomes:",o:["2 times","3 times","4 times","8 times"],a:2,e:"Area is proportional to r², so doubling the radius makes the area four times."},
-{q:"The common difference of the AP 11, 8, 5, 2, ... is:",o:["3","−3","5","−5"],a:1,e:"Common difference = 8−11 = −3."}
+{q:"The common difference of the AP 11, 8, 5, 2, ... is:",o:["3","−3","5","−5"],a:1,e:"Common difference = 8−11 = −3."},
+{q:"A balanced chemical equation obeys which law?",o:["Law of gravitation", "Law of conservation of mass", "Ohm's law", "Newton's third law"],a:1,e:"The number of atoms of each element is conserved in a chemical reaction."},
+{q:"Which is a combination reaction?",o:["2Mg + O₂ → 2MgO", "CaCO₃ → CaO + CO₂", "Zn + CuSO₄ → ZnSO₄ + Cu", "AgNO₃ + NaCl → AgCl + NaNO₃"],a:0,e:"Two reactants combine to form one product."},
+{q:"A solution with pH 3 is:",o:["Acidic", "Neutral", "Basic", "Always a salt"],a:0,e:"A pH below 7 indicates an acidic solution."},
+{q:"The chemical formula of baking soda is:",o:["Na₂CO₃", "NaHCO₃", "CaOCl₂", "CaSO₄"],a:1,e:"Baking soda is sodium hydrogen carbonate, NaHCO₃."},
+{q:"Which metal can displace copper from copper sulphate solution?",o:["Gold", "Silver", "Zinc", "Copper"],a:2,e:"Zinc is more reactive than copper."},
+{q:"Ionic compounds conduct electricity when:",o:["Always solid", "Molten or dissolved in water", "Only as crystals", "They are frozen"],a:1,e:"Their ions are free to move in molten or aqueous states."},
+{q:"The ability of carbon to form long chains is called:",o:["Isomerism", "Catenation", "Neutralisation", "Corrosion"],a:1,e:"Catenation is self-linking of carbon atoms."},
+{q:"Which bond is present in methane?",o:["Ionic", "Covalent", "Metallic", "Hydrogen only"],a:1,e:"Carbon and hydrogen share electron pairs in covalent bonds."},
+{q:"The site of most absorption of digested food in humans is:",o:["Stomach", "Small intestine", "Large intestine", "Oesophagus"],a:1,e:"Villi in the small intestine provide a large surface area for absorption."},
+{q:"Which tissue transports water in plants?",o:["Phloem", "Xylem", "Epidermis", "Stomata"],a:1,e:"Xylem transports water and dissolved minerals from roots."},
+{q:"The functional unit of the kidney is:",o:["Neuron", "Alveolus", "Nephron", "Villus"],a:2,e:"Nephrons filter blood and help form urine."},
+{q:"A quick automatic response to a stimulus is called:",o:["Thinking", "Reflex action", "Growth", "Digestion"],a:1,e:"A reflex action is rapid and automatic, often coordinated through the spinal cord."},
+{q:"A shoot bending towards light shows:",o:["Geotropism", "Phototropism", "Hydrotropism", "Chemotropism"],a:1,e:"Phototropism is a plant growth response to light."},
+{q:"Budding is a type of:",o:["Sexual reproduction", "Asexual reproduction", "Pollination", "Fertilisation"],a:1,e:"Budding forms a new individual from an outgrowth on one parent."},
+{q:"The fusion of male and female gametes is called:",o:["Pollination", "Fertilisation", "Germination", "Fragmentation"],a:1,e:"Fertilisation forms a zygote."},
+{q:"In a simple Tt × Tt monohybrid cross, the genotype ratio is:",o:["3:1", "1:2:1", "1:1", "9:3:3:1"],a:1,e:"The possible genotypes TT, Tt, Tt and tt give a 1:2:1 ratio."},
+{q:"The mirror formula is:",o:["1/f = 1/v + 1/u", "1/f = 1/v − 1/u", "P = VI", "V = IR"],a:0,e:"For spherical mirrors, 1/f=1/v+1/u using the Cartesian sign convention."},
+{q:"A lens of focal length +0.5 m has power:",o:["−2 D", "+2 D", "+0.5 D", "−0.5 D"],a:1,e:"P=1/f in metres, so P=1/0.5=+2 dioptres."},
+{q:"Myopia is corrected using a:",o:["Convex lens", "Concave lens", "Plane mirror", "Prism only"],a:1,e:"A concave lens diverges incoming rays so the image forms on the retina."},
+{q:"The splitting of white light into its colours is called:",o:["Reflection", "Dispersion", "Absorption", "Conduction"],a:1,e:"Different colours refract by different amounts in a prism."},
+{q:"Ohm's law is represented by:",o:["V = IR", "P = mgh", "I = V²R", "R = V + I"],a:0,e:"At constant temperature, potential difference is proportional to current."},
+{q:"Two resistors of 2 Ω and 3 Ω in series have equivalent resistance:",o:["1.2 Ω", "5 Ω", "6 Ω", "0.5 Ω"],a:1,e:"In series, resistances add: 2+3=5 Ω."},
+{q:"The SI unit of electric power is:",o:["Volt", "Ampere", "Watt", "Ohm"],a:2,e:"Electric power is measured in watts."},
+{q:"The direction of magnetic field around a straight current-carrying wire can be found using:",o:["Fleming's left-hand rule", "Right-hand thumb rule", "Snell's law", "Ohm's law"],a:1,e:"The right-hand thumb rule gives the field direction."},
+{q:"Which device protects a household circuit from excessive current?",o:["Fuse or MCB", "Glass prism", "Thermometer", "Voltmeter"],a:0,e:"A fuse or MCB interrupts the circuit when current becomes excessive."},
+{q:"In a food chain, producers are usually:",o:["Green plants", "Carnivores", "Decomposers only", "Top consumers"],a:0,e:"Green plants make food using sunlight and form the first trophic level."},
+{q:"Approximately what fraction of energy is transferred to the next trophic level?",o:["100%", "50%", "10%", "0%"],a:2,e:"The 10% law is a useful general rule for energy transfer between trophic levels."},
+{q:"Which is non-biodegradable?",o:["Vegetable peel", "Paper", "Plastic bottle", "Cotton cloth"],a:2,e:"Most conventional plastics persist and are not readily decomposed by microorganisms."}
 ];
 let progress=JSON.parse(localStorage.getItem("ss_progress")||'{"done":[],"attempts":0,"best":0}');
-if(progress.quizVersion!==3){progress.attempts=0;progress.best=0;progress.quizVersion=3;}
+if(progress.quizVersion!==4){progress.attempts=0;progress.best=0;progress.quizVersion=4;}
 function save(){localStorage.setItem("ss_progress",JSON.stringify(progress))}
 function showPage(id){document.querySelectorAll(".page").forEach(p=>p.classList.add("hidden"));document.getElementById(id).classList.remove("hidden");document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));if(id==="progress")renderProgress();window.scrollTo(0,0)}
 document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
-function renderSubjects(){document.getElementById("subjectGrid").innerHTML=lessons.map(l=>`<div class="card"><div class="subject-icon">${l.icon}</div><h3>${l.name}</h3><p class="muted">Starter chapter: ${l.chapter}</p><button onclick="openLesson('${l.id}')">Open lesson →</button></div>`).join("")}
+function renderSubjects(){document.getElementById("subjectGrid").innerHTML=lessons.map(l=>`<div class="card"><div class="subject-icon">${l.icon}</div><h3>${l.name}</h3><p class="muted">Study pack: ${l.chapter}</p><button onclick="openLesson('${l.id}')">Open lesson →</button></div>`).join("")}
 function openLesson(id){const l=lessons.find(x=>x.id===id);document.getElementById("lessonContent").innerHTML=`<span class="pill">${l.name}</span>${l.body}<button class="primary" onclick="markDone('${id}')">Mark lesson complete ✓</button> <button onclick="showPage('subjects')">Back to subjects</button>`;showPage("lesson")}
 function markDone(id){if(!progress.done.includes(id))progress.done.push(id);save();alert("Lesson marked complete!");renderProgress()}
 function renderQuiz(){document.getElementById("quizContent").innerHTML=questions.map((q,i)=>`<div class="question"><b>${i+1}. ${q.q}</b>${q.o.map((v,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${v}</label>`).join("")}<div id="f${i}" class="feedback"></div></div>`).join("")+`<button class="primary" onclick="checkQuiz()">Check answers</button><p id="quizResult" aria-live="polite"></p>`}
