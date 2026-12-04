@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#173b72">
-<title>StudySaathi | Class 10 CBSE</title>
+<title>StudySaathi V5 | Class 10 CBSE</title>
 <style>
 :root{--navy:#173b72;--blue:#2864c5;--bg:#f4f7fc;--ink:#17243a;--muted:#64748b;--line:#e1e8f2;--white:#fff;--green:#16865b}
 *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
@@ -37,14 +37,14 @@ a{color:var(--blue)}
 </head>
 <body>
 <header>
- <div class="top"><div><div class="brand">📘 StudySaathi</div><div class="tag">Learn • Practise • Improve | Class 10 CBSE</div></div><div class="tag">Academic session 2026–27</div></div>
+ <div class="top"><div><div class="brand">📘 StudySaathi</div><div class="tag">Learn • Practise • Improve | Class 10 CBSE</div></div><div class="tag">V5 • Academic session 2026–27</div></div>
  <nav aria-label="Main navigation">
   <button class="active" data-page="home">Home</button><button data-page="subjects">Subjects</button><button data-page="quiz">Quiz</button><button data-page="progress">My Progress</button>
  </nav>
 </header>
 <main>
 <section id="home" class="page">
- <div class="hero"><span class="pill">Welcome, learner!</span><h1>Your Class 10 study space</h1><p class="muted">Six subjects in one place. Start with a lesson, practise a quiz and track your revision on this device.</p><button class="primary" onclick="showPage('subjects')">Explore subjects →</button></div>
+ <div class="hero"><span class="pill">Welcome, learner!</span><h1>Your Class 10 study space</h1><p class="muted">Six subjects in one place. Mathematics now has a complete chapter-wise revision pack; practise a quiz and track your revision on this device.</p><button class="primary" onclick="showPage('subjects')">Explore subjects →</button></div>
  <div class="grid">
   <div class="card"><div class="subject-icon">📚</div><h3>6 subjects</h3><p class="muted">Maths, Science, SST, English, Hindi and IT.</p></div>
   <div class="card"><div class="subject-icon">🧠</div><h3>Practice quizzes</h3><p class="muted">Try sample questions and see explanations.</p></div>
@@ -58,7 +58,7 @@ a{color:var(--blue)}
 </section>
 <section id="lesson" class="page hidden"><div class="panel lesson" id="lessonContent"></div></section>
 <section id="quiz" class="page hidden">
- <div class="hero"><h1>Quick Practice Quiz</h1><p class="muted">Mixed-subject practice plus 10 Mathematics questions from Chapters 1–5. Choose an answer and check the explanations.</p></div>
+ <div class="hero"><h1>Quick Practice Quiz</h1><p class="muted">Mixed-subject practice plus Mathematics questions covering Chapters 1–14. Choose an answer and check the explanations.</p></div>
  <div class="panel" id="quizContent"></div>
 </section>
 <section id="progress" class="page hidden">
@@ -70,8 +70,9 @@ a{color:var(--blue)}
 <footer>StudySaathi • Student learning project • Not affiliated with CBSE</footer>
 <script>
 const lessons=[
-{ id:"math",icon:"➗",name:"Mathematics Standard",chapter:"Chapters 1–5: One-shot Revision",body:`<h2>Mathematics Standard – Chapters 1 to 5</h2>
-<p><b>One-shot revision pack:</b> chapter-wise concepts, formula sheet, solved examples, board-style practice and a self-check quiz.</p>
+{ id:"math",icon:"➗",name:"Mathematics Standard",chapter:"Complete syllabus: Chapters 1–14",body:`<h2>Mathematics Standard – Chapters 1 to 5</h2>
+<p><b>Complete Mathematics Standard revision pack:</b> all 14 NCERT chapter headings, key concepts, formulae, solved examples and board-style practice.</p>
+<p class="muted">The topic coverage is aligned to the CBSE Class X Mathematics 2026–27 curriculum. The order below follows the NCERT textbook chapter sequence.</p>
 <div class="note"><b>CBSE 2026–27 focus:</b> This pack follows the first five chapters in the Class 10 Mathematics syllabus. Use your prescribed NCERT textbook and teacher's instructions for the final scope.</div>
 
 <h3>Chapter 1 – Real Numbers</h3>
@@ -154,7 +155,143 @@ const lessons=[
 <li>Can you solve a quadratic equation and interpret its discriminant?</li>
 <li>Can you find the nth term and sum of an AP?</li>
 </ol>
-<p class="muted"><b>Study order:</b> Read the formula strip → redo the five solved examples without looking → attempt the Mathematics questions in the Quiz section.</p>`},
+<p class="muted"><b>Study order:</b> Read the formula strip → redo the five solved examples without looking → attempt the Mathematics questions in the Quiz section.</p>
+
+<h3 id="math-ch6">Chapter 6 – Triangles</h3>
+<ul>
+<li><b>Similar triangles:</b> Their corresponding angles are equal and corresponding sides are in the same ratio.</li>
+<li><b>AA criterion:</b> If two angles of one triangle are equal to two angles of another triangle, the triangles are similar.</li>
+<li><b>SSS criterion:</b> If corresponding sides are proportional, the triangles are similar.</li>
+<li><b>SAS criterion:</b> If one included angle is equal and the including sides are proportional, the triangles are similar.</li>
+<li><b>Basic Proportionality Theorem (BPT):</b> A line parallel to one side of a triangle divides the other two sides in the same ratio.</li>
+<li><b>Converse of BPT:</b> If a line divides two sides in the same ratio, it is parallel to the third side.</li>
+<li><b>Area relation:</b> The ratio of areas of two similar triangles equals the square of the ratio of their corresponding sides.</li>
+</ul>
+<div class="note"><b>Solved example:</b> In ΔABC, DE ∥ BC, with D on AB and E on AC. If AD=2 cm, DB=3 cm and AE=4 cm, then AD/DB = AE/EC. So 2/3=4/EC and EC=6 cm.</div>
+<p><b>One-shot recall:</b> Similarity is about equal shape; congruence is equal shape and equal size. For BPT, keep the corresponding side segments in the correct order.</p>
+<p><b>Board practice:</b> Prove BPT; use its converse; prove triangles similar using AA, SSS or SAS; solve questions using corresponding sides and areas.</p>
+
+<h3 id="math-ch7">Chapter 7 – Coordinate Geometry</h3>
+<ul>
+<li>For points A(x₁,y₁) and B(x₂,y₂), <b>distance formula</b>: AB = √[(x₂−x₁)²+(y₂−y₁)²].</li>
+<li><b>Section formula (internal division):</b> If P divides A(x₁,y₁) and B(x₂,y₂) in the ratio m:n, then P = ((mx₂+nx₁)/(m+n), (my₂+ny₁)/(m+n)).</li>
+<li><b>Midpoint formula:</b> ((x₁+x₂)/2, (y₁+y₂)/2).</li>
+</ul>
+<div class="note"><b>Solved example:</b> Distance between (1,2) and (4,6) = √[(4−1)²+(6−2)²] = √(9+16) = 5 units.</div>
+<p><b>One-shot recall:</b> Subtract x-coordinates from x-coordinates and y-coordinates from y-coordinates. In the section formula, the ratio is opposite-weighted.</p>
+<p><b>Board practice:</b> Find distances, coordinates of an internally dividing point, and use distances to check whether a triangle is isosceles or a point lies at a specified distance.</p>
+
+<h3 id="math-ch8">Chapter 8 – Introduction to Trigonometry</h3>
+<p>In a right triangle, for an acute angle θ:</p>
+<ul>
+<li>sin θ = Perpendicular / Hypotenuse</li>
+<li>cos θ = Base / Hypotenuse</li>
+<li>tan θ = Perpendicular / Base</li>
+<li>cosec θ = Hypotenuse / Perpendicular = 1/sin θ</li>
+<li>sec θ = Hypotenuse / Base = 1/cos θ</li>
+<li>cot θ = Base / Perpendicular = 1/tan θ</li>
+</ul>
+<p><b>Important identities:</b> sin²θ + cos²θ = 1; 1 + tan²θ = sec²θ; 1 + cot²θ = cosec²θ.</p>
+<div class="note"><b>Standard values:</b><br>θ: 0° | 30° | 45° | 60° | 90°<br>sin θ: 0 | 1/2 | 1/√2 | √3/2 | 1<br>cos θ: 1 | √3/2 | 1/√2 | 1/2 | 0<br>tan θ: 0 | 1/√3 | 1 | √3 | not defined</div>
+<p><b>Solved example:</b> If sin θ=3/5 for an acute angle, then perpendicular=3 and hypotenuse=5 in a matching right triangle. Base=4 by Pythagoras, so cos θ=4/5 and tan θ=3/4.</p>
+<p><b>One-shot recall:</b> SOH–CAH–TOA helps remember sin, cos and tan. Learn the standard-angle table and use identities to simplify expressions.</p>
+<p><b>Board practice:</b> Evaluate ratios at standard angles; find other ratios when one ratio is given; prove simple identities using sin²θ+cos²θ=1.</p>
+
+<h3 id="math-ch9">Chapter 9 – Some Applications of Trigonometry</h3>
+<ul>
+<li><b>Angle of elevation:</b> The angle between the horizontal line and the upward line of sight.</li>
+<li><b>Angle of depression:</b> The angle between the horizontal line and the downward line of sight.</li>
+<li>Use tan θ = height / horizontal distance when the opposite and adjacent sides are involved.</li>
+<li>Use sin θ or cos θ when the hypotenuse is part of the given information.</li>
+<li>Draw a labelled right-triangle diagram before choosing a ratio. The syllabus limits these problems to angles 30°, 45° and 60° and no more than two right triangles.</li>
+</ul>
+<div class="note"><b>Solved example:</b> A tree casts a 10 m shadow when the sun's angle of elevation is 45°. Since tan 45° = height/10 = 1, the tree's height is 10 m.</div>
+<p><b>One-shot recall:</b> Mark the horizontal distance, vertical height and line of sight. Keep units consistent and state the final answer with units.</p>
+<p><b>Board practice:</b> Solve simple height-and-distance situations involving a tower, tree or building and angles 30°, 45° or 60°.</p>
+
+<h3 id="math-ch10">Chapter 10 – Circles</h3>
+<ul>
+<li>A <b>tangent</b> touches a circle at exactly one point, called the point of contact.</li>
+<li>The tangent at any point of a circle is perpendicular to the radius through the point of contact.</li>
+<li>The lengths of two tangents drawn from the same external point to a circle are equal.</li>
+</ul>
+<div class="note"><b>Solved example:</b> From an external point P, two tangents PA and PB touch a circle. If PA=7 cm, then PB=7 cm.</div>
+<p><b>One-shot recall:</b> Radius ⟂ tangent at contact. Tangents from the same external point have equal lengths.</p>
+<p><b>Board practice:</b> Prove the two tangent theorems and use equal tangent lengths to find unknown lengths or perimeter values.</p>
+
+<h3 id="math-ch11">Chapter 11 – Areas Related to Circles</h3>
+<ul>
+<li><b>Circumference:</b> 2πr. <b>Area:</b> πr².</li>
+<li><b>Arc length:</b> (θ/360°) × 2πr.</li>
+<li><b>Area of a sector:</b> (θ/360°) × πr².</li>
+<li><b>Area of a segment:</b> Area of sector − area of the triangle formed by the two radii and chord.</li>
+<li>For the prescribed segment problems, central angles are restricted to 60°, 90° and 120°.</li>
+</ul>
+<div class="note"><b>Solved example:</b> For r=7 cm and θ=90°, sector area = (90/360)×π×49 = 49π/4 cm² = 38.5 cm² when π=22/7.</div>
+<p><b>One-shot recall:</b> A sector is a slice; a segment is the region between a chord and its arc. Check whether the question asks for arc length, sector area or segment area.</p>
+<p><b>Board practice:</b> Find arc lengths, sector areas, segment areas and shaded areas made from circles and simple plane figures.</p>
+
+<h3 id="math-ch12">Chapter 12 – Surface Areas and Volumes</h3>
+<p><b>Useful formulae</b></p>
+<ul>
+<li><b>Cube:</b> TSA=6a²; volume=a³.</li>
+<li><b>Cuboid:</b> TSA=2(lb+bh+hl); volume=lbh.</li>
+<li><b>Cylinder:</b> CSA=2πrh; TSA=2πr(r+h); volume=πr²h.</li>
+<li><b>Cone:</b> slant height l=√(r²+h²); CSA=πrl; TSA=πr(l+r); volume=(1/3)πr²h.</li>
+<li><b>Sphere:</b> surface area=4πr²; volume=(4/3)πr³.</li>
+<li><b>Hemisphere:</b> CSA=2πr²; TSA=3πr²; volume=(2/3)πr³.</li>
+</ul>
+<div class="note"><b>Solved example:</b> A cylinder has radius 3 cm and height 5 cm. Its volume = π×3²×5 = 45π cm³.</div>
+<p><b>Combination of solids:</b> Add volumes when solids are joined without overlap. For exposed surface area, include only the surfaces that remain visible; do not count joined faces.</p>
+<p><b>One-shot recall:</b> Convert all measurements to the same unit. Area is in square units and volume is in cubic units. Read carefully whether the question asks for curved or total surface area.</p>
+<p><b>Board practice:</b> Find surface areas and volumes of combinations of any two of cubes, cuboids, spheres, hemispheres, right circular cylinders and cones.</p>
+
+<h3 id="math-ch13">Chapter 13 – Statistics</h3>
+<ul>
+<li><b>Class mark:</b> xᵢ = (upper limit + lower limit)/2.</li>
+<li><b>Mean (direct method):</b> x̄ = Σfᵢxᵢ / Σfᵢ.</li>
+<li><b>Mean (assumed mean):</b> x̄ = a + Σfᵢdᵢ / Σfᵢ, where dᵢ=xᵢ−a.</li>
+<li><b>Mean (step-deviation):</b> x̄ = a + h(Σfᵢuᵢ / Σfᵢ), where uᵢ=(xᵢ−a)/h.</li>
+<li><b>Median:</b> l + [(N/2 − cf)/f] × h.</li>
+<li><b>Mode:</b> l + [(f₁−f₀)/(2f₁−f₀−f₂)] × h.</li>
+</ul>
+<p>For median and mode, l is the lower boundary of the relevant class, h is class size, N=Σf, cf is cumulative frequency before the median class, f is its frequency, and f₁, f₀, f₂ are the modal-class, preceding-class and succeeding-class frequencies respectively.</p>
+<div class="note"><b>Solved example (mean):</b> If class marks are 5, 15 and 25 with frequencies 2, 3 and 1, then mean = (2×5+3×15+1×25)/(2+3+1) = 80/6 = 13⅓.</div>
+<p><b>One-shot recall:</b> Make a frequency table, calculate cumulative frequency for median, and identify the modal class as the class with the highest frequency. Follow the method asked in the question.</p>
+<p><b>Board practice:</b> Calculate mean by direct, assumed mean and step-deviation methods; calculate median and mode of grouped data. Avoid bimodal cases as specified in the syllabus.</p>
+
+<h3 id="math-ch14">Chapter 14 – Probability</h3>
+<ul>
+<li><b>Classical probability:</b> P(E) = Number of outcomes favourable to E / Total number of equally likely outcomes.</li>
+<li>Probability is always between 0 and 1 inclusive: 0 ≤ P(E) ≤ 1.</li>
+<li><b>Impossible event:</b> probability 0. <b>Sure event:</b> probability 1.</li>
+<li><b>Complement:</b> P(not E) = 1 − P(E).</li>
+</ul>
+<div class="note"><b>Solved example:</b> A fair die has six equally likely outcomes. The probability of getting an even number is 3/6 = 1/2.</div>
+<p><b>One-shot recall:</b> List the equally likely outcomes first, count favourable outcomes, then simplify the fraction.</p>
+<p><b>Board practice:</b> Solve simple questions based on coins, dice, numbered cards and everyday events using the classical definition.</p>
+
+<h3>Complete Mathematics formula strip</h3>
+<div class="note">
+<b>Real Numbers:</b> HCF × LCM = product of two positive integers.<br>
+<b>Polynomials:</b> α+β=−b/a; αβ=c/a.<br>
+<b>Linear Equations:</b> unique: a₁/a₂ ≠ b₁/b₂; none: a₁/a₂=b₁/b₂≠c₁/c₂; infinite: all three ratios equal.<br>
+<b>Quadratic:</b> x=[−b±√(b²−4ac)]/(2a); D=b²−4ac.<br>
+<b>AP:</b> aₙ=a+(n−1)d; Sₙ=n/2[2a+(n−1)d]=n/2(a+l).<br>
+<b>Coordinate Geometry:</b> d=√[(x₂−x₁)²+(y₂−y₁)²]; midpoint=((x₁+x₂)/2,(y₁+y₂)/2).<br>
+<b>Trigonometry:</b> sin=P/H; cos=B/H; tan=P/B; sin²θ+cos²θ=1.<br>
+<b>Circle:</b> circumference=2πr; area=πr²; sector area=(θ/360°)πr².<br>
+<b>Probability:</b> P(E)=favourable outcomes/total equally likely outcomes.
+</div>
+<h3>Mathematics chapter checklist</h3>
+<ol>
+<li>Can you explain and apply the key result from each chapter?</li>
+<li>Can you solve at least one NCERT example and exercise question from every chapter?</li>
+<li>Can you draw and label diagrams for triangles, circles and trigonometry questions?</li>
+<li>Can you select the correct formula and write units in mensuration questions?</li>
+<li>Can you show all working steps clearly in board-style questions?</li>
+</ol>
+<p class="muted"><b>Recommended study order:</b> Learn one chapter → practise NCERT examples → solve exercise questions → revise the formula strip → attempt the Mathematics quiz. Use your teacher's instructions and the official CBSE syllabus for final exam scope.</p>`},
 { id:"science",icon:"🧪",name:"Science",chapter:"Chemical Reactions and Equations",body:`<h2>Chemical Reactions and Equations</h2><p>A chemical reaction is a process in which one or more substances change into new substances with different properties.</p><h3>1. Writing equations</h3><p>Reactants are written on the left and products on the right. An arrow shows the direction of the reaction.</p><div class="note"><b>Example:</b> 2Mg + O₂ → 2MgO. Magnesium reacts with oxygen to form magnesium oxide.</div><h3>2. Why balance an equation?</h3><p>A chemical equation must be balanced because atoms are neither created nor destroyed in a chemical reaction. The number of atoms of each element must be equal on both sides.</p><h3>3. Common types</h3><ul><li>Combination: two or more reactants form one product.</li><li>Decomposition: one compound breaks into simpler substances.</li><li>Displacement: a more reactive element displaces a less reactive one.</li><li>Double displacement: ions are exchanged between compounds.</li><li>Oxidation and reduction: processes involving gain or loss of oxygen or hydrogen, or electron transfer.</li></ul><div class="note"><b>Study tip:</b> Practise balancing equations by changing coefficients, never the chemical formula subscripts.</div>`},
 { id:"sst",icon:"🌍",name:"Social Science",chapter:"Nationalism in India",body:`<h2>Nationalism in India</h2><p>After the First World War, many Indians opposed colonial policies and demanded self-government. Mahatma Gandhi introduced the idea of satyagraha as a method of non-violent resistance.</p><h3>1. The Rowlatt Act (1919)</h3><p>The Act allowed detention without trial. It caused widespread opposition.</p><h3>2. Jallianwala Bagh</h3><p>On 13 April 1919, people gathered at Jallianwala Bagh in Amritsar. General Dyer ordered troops to fire on the crowd. The event deeply shocked the country.</p><h3>3. Non-Cooperation Movement</h3><p>Launched in 1920, it encouraged people to surrender titles, boycott foreign goods and withdraw from colonial institutions. It was withdrawn in 1922 after the Chauri Chaura incident.</p><h3>4. Civil Disobedience Movement</h3><p>In 1930 Gandhi began the Salt March from Sabarmati Ashram to Dandi to challenge the British salt law.</p><div class="note"><b>Board preparation:</b> Learn causes, methods, participation of different social groups and the limits of the movements from your prescribed NCERT chapter.</div>`},
 { id:"english",icon:"📖",name:"English Language & Literature",chapter:"A Letter to God",body:`<h2>A Letter to God – Starter lesson</h2><p><b>Author:</b> Gregorio López y Fuentes.</p><p>The story centres on Lencho, a farmer whose crop is destroyed by a hailstorm. He has strong faith and writes a letter to God asking for money to help his family.</p><h3>Key ideas</h3><ul><li>Faith and hope during hardship.</li><li>Kindness and generosity of the post office employees.</li><li>Irony: Lencho trusts God completely but misunderstands the people who help him.</li></ul><h3>Vocabulary</h3><ul><li><b>Hailstones:</b> balls of ice that fall from clouds.</li><li><b>Intimately:</b> closely or in detail.</li><li><b>Plague:</b> something that causes great trouble.</li></ul><div class="note"><b>Practice:</b> Explain how the postmaster helps Lencho and why Lencho calls the employees “a bunch of crooks”. Write in your own words.</div>`},
@@ -162,7 +299,7 @@ const lessons=[
 { id:"it",icon:"💻",name:"Information Technology (402)",chapter:"Digital Documentation – Writer",body:`<h2>Digital Documentation – LibreOffice Writer</h2><p>Word-processing software is used to create, edit, format, save and print text documents. LibreOffice Writer is an example.</p><h3>Useful features</h3><ul><li>Character formatting: font, size, bold, italic and underline.</li><li>Paragraph formatting: alignment, indentation and spacing.</li><li>Styles: apply consistent formatting to headings and text.</li><li>Tables: organise information in rows and columns.</li><li>Insert tools: add images, page numbers, headers and footers.</li></ul><h3>Good document practice</h3><p>Use meaningful file names, save work regularly, use headings consistently and proofread before sharing.</p><div class="note"><b>Practical task:</b> Create a one-page school notice with a title, date, short paragraphs and a table of event details.</div>`}
 ];
 const questions=[
-{q:"Which expression represents Euclid’s division lemma?",o:["a = b + q + r","a = bq + r, 0 ≤ r < b","a = br + q²","a = q/r"],a:1,e:"Euclid’s division lemma states a = bq + r, where 0 ≤ r < b."},
+{q:"Which statement is the Fundamental Theorem of Arithmetic?",o:["Every number is prime","Every composite number has a unique prime factorisation apart from order","Every integer is even","Every fraction terminates"],a:1,e:"Every composite number can be expressed uniquely as a product of primes, apart from the order of the factors."},
 {q:"A balanced chemical equation has equal numbers of:",o:["Molecules only","Atoms of each element on both sides","Products and reactants","Compounds"],a:1,e:"The law of conservation of mass requires equal numbers of each type of atom."},
 {q:"The Rowlatt Act was passed in:",o:["1905","1919","1922","1930"],a:1,e:"The Rowlatt Act was passed in 1919."},
 {q:"Who wrote 'A Letter to God'?",o:["Ruskin Bond","G.L. Fuentes","R.K. Narayan","Mulk Raj Anand"],a:1,e:"The story is by Gregorio López y Fuentes."},
@@ -179,9 +316,28 @@ const questions=[
 {q:"The sum of the first 10 natural numbers is:",o:["45","50","55","60"],a:2,e:"S₁₀=10/2×(1+10)=55."},
 {q:"If the zeroes of a monic quadratic are 2 and 5, the polynomial is:",o:["x²+7x+10","x²−7x+10","x²−3x+10","x²+3x−10"],a:1,e:"Polynomial=x²−(sum)x+product=x²−7x+10."},
 {q:"For the rational number 7/40 in lowest terms, its decimal expansion is:",o:["Terminating","Non-terminating recurring","Non-terminating non-recurring","An integer"],a:0,e:"40=2³×5. The denominator has only prime factors 2 and 5, so the decimal terminates."}
+,
+{q:"If two triangles are similar, the ratio of their areas is equal to:",o:["The ratio of corresponding sides","The square of the ratio of corresponding sides","The cube of the ratio of corresponding sides","The sum of corresponding sides"],a:1,e:"For similar triangles, the ratio of areas equals the square of the ratio of corresponding sides."},
+{q:"The distance between (0,0) and (3,4) is:",o:["3 units","4 units","5 units","7 units"],a:2,e:"Distance = √(3²+4²)=√25=5 units."},
+{q:"If sin θ = 3/5 for an acute angle, then cos θ is:",o:["3/4","4/5","5/4","5/3"],a:1,e:"Using a 3-4-5 right triangle, the adjacent side is 4 and hypotenuse is 5, so cos θ=4/5."},
+{q:"A pole casts a 6 m shadow when the angle of elevation of the sun is 45°. Its height is:",o:["3 m","6 m","6√3 m","12 m"],a:1,e:"tan 45°=height/6=1, so height=6 m."},
+{q:"A tangent to a circle is perpendicular to the radius at:",o:["The centre","The point of contact","Any point outside the circle","The diameter's other end"],a:1,e:"The tangent at a point of a circle is perpendicular to the radius through the point of contact."},
+{q:"The area of a 90° sector of a circle of radius 4 cm is:",o:["4π cm²","8π cm²","16π cm²","π cm²"],a:0,e:"Sector area=(90/360)×π×4²=4π cm²."},
+{q:"The volume of a cylinder of radius 2 cm and height 5 cm is:",o:["10π cm³","20π cm³","25π cm³","40π cm³"],a:1,e:"Volume=πr²h=π×4×5=20π cm³."},
+{q:"The class mark of the interval 10–20 is:",o:["10","15","20","30"],a:1,e:"Class mark=(10+20)/2=15."},
+{q:"A fair coin is tossed once. The probability of getting a head is:",o:["0","1/4","1/2","1"],a:2,e:"There is one favourable outcome out of two equally likely outcomes, so P(head)=1/2."},
+{q:"If a point divides a line segment in the ratio 1:1, it is the:",o:["Origin","Midpoint","Focus","Vertex"],a:1,e:"A 1:1 internal division gives the midpoint of the line segment."},
+{q:"If two tangents are drawn from the same external point, their lengths are:",o:["Always different","Equal","Both zero","In the ratio 1:2"],a:1,e:"Tangents drawn from the same external point to a circle are equal in length."},
+{q:"Which identity is correct?",o:["sin²θ − cos²θ = 1","sin²θ + cos²θ = 1","sin θ + cos θ = 1","tan²θ + sec²θ = 1"],a:1,e:"The fundamental trigonometric identity is sin²θ+cos²θ=1."},
+{q:"The probability of an impossible event is:",o:["0","1/2","1","2"],a:0,e:"An impossible event has probability zero."},
+{q:"For grouped data, the median formula uses which value before the median class?",o:["Total frequency only","Cumulative frequency before the median class","Highest class mark","Modal frequency"],a:1,e:"Median = l + [(N/2 − cf)/f]×h, where cf is cumulative frequency before the median class."},
+{q:"The curved surface area of a cylinder is:",o:["πr²h","2πrh","2πr²","πrl"],a:1,e:"Curved surface area of a right circular cylinder is 2πrh."},
+{q:"In the section formula, a point divides AB internally in ratio m:n. Its x-coordinate is:",o:["(mx₁+nx₂)/(m+n)","(mx₂+nx₁)/(m+n)","x₁+x₂","(x₂−x₁)/2"],a:1,e:"For A(x₁,y₁), B(x₂,y₂), internal ratio m:n gives x=(mx₂+nx₁)/(m+n)."},
+{q:"If the radius of a circle is doubled, its area becomes:",o:["2 times","3 times","4 times","8 times"],a:2,e:"Area is proportional to r², so doubling the radius makes the area four times."},
+{q:"The common difference of the AP 11, 8, 5, 2, ... is:",o:["3","−3","5","−5"],a:1,e:"Common difference = 8−11 = −3."}
 ];
 let progress=JSON.parse(localStorage.getItem("ss_progress")||'{"done":[],"attempts":0,"best":0}');
-if(!progress.quizVersion){progress.attempts=0;progress.best=0;progress.quizVersion=2;}
+if(progress.quizVersion!==3){progress.attempts=0;progress.best=0;progress.quizVersion=3;}
 function save(){localStorage.setItem("ss_progress",JSON.stringify(progress))}
 function showPage(id){document.querySelectorAll(".page").forEach(p=>p.classList.add("hidden"));document.getElementById(id).classList.remove("hidden");document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));if(id==="progress")renderProgress();window.scrollTo(0,0)}
 document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
