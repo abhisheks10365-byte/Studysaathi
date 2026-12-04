@@ -58,7 +58,7 @@ a{color:var(--blue)}
 </section>
 <section id="lesson" class="page hidden"><div class="panel lesson" id="lessonContent"></div></section>
 <section id="quiz" class="page hidden">
- <div class="hero"><h1>Quick Practice Quiz</h1><p class="muted">A short mixed-subject starter quiz. Choose an answer and check your result.</p></div>
+ <div class="hero"><h1>Quick Practice Quiz</h1><p class="muted">Mixed-subject practice plus 10 Mathematics questions from Chapters 1–5. Choose an answer and check the explanations.</p></div>
  <div class="panel" id="quizContent"></div>
 </section>
 <section id="progress" class="page hidden">
@@ -70,7 +70,91 @@ a{color:var(--blue)}
 <footer>StudySaathi • Student learning project • Not affiliated with CBSE</footer>
 <script>
 const lessons=[
-{ id:"math",icon:"➗",name:"Mathematics Standard",chapter:"Real Numbers",body:`<h2>Real Numbers</h2><p><b>Learning goals:</b> understand Euclid’s division lemma, the Fundamental Theorem of Arithmetic and decimal expansions.</p><h3>1. Euclid’s Division Lemma</h3><p>For positive integers a and b, there exist unique whole numbers q and r such that <b>a = bq + r</b>, where 0 ≤ r &lt; b.</p><div class="note"><b>Example:</b> 17 = 5 × 3 + 2. Here quotient q = 3 and remainder r = 2.</div><h3>2. Fundamental Theorem of Arithmetic</h3><p>Every composite number can be expressed as a product of primes, and this factorisation is unique apart from the order of the factors.</p><p><b>Example:</b> 60 = 2² × 3 × 5.</p><h3>3. HCF and LCM</h3><p>Using prime factorisation, HCF is the product of common prime factors with the smallest powers; LCM uses all prime factors with the greatest powers.</p><div class="note"><b>Remember:</b> For two positive integers, HCF × LCM = product of the two numbers.</div><h3>Check yourself</h3><p>Find the prime factorisation of 84: 84 = 2² × 3 × 7.</p>`},
+{ id:"math",icon:"➗",name:"Mathematics Standard",chapter:"Chapters 1–5: One-shot Revision",body:`<h2>Mathematics Standard – Chapters 1 to 5</h2>
+<p><b>One-shot revision pack:</b> chapter-wise concepts, formula sheet, solved examples, board-style practice and a self-check quiz.</p>
+<div class="note"><b>CBSE 2026–27 focus:</b> This pack follows the first five chapters in the Class 10 Mathematics syllabus. Use your prescribed NCERT textbook and teacher's instructions for the final scope.</div>
+
+<h3>Chapter 1 – Real Numbers</h3>
+<ul>
+<li><b>Fundamental Theorem of Arithmetic:</b> Every composite number can be written as a product of primes, uniquely apart from the order of the factors.</li>
+<li><b>HCF:</b> Take common prime factors with the smallest powers.</li>
+<li><b>LCM:</b> Take every prime factor with the greatest powers.</li>
+<li><b>For two positive integers:</b> HCF × LCM = product of the two integers.</li>
+<li><b>Terminating decimal test:</b> For a rational number p/q in lowest terms, its decimal expansion terminates exactly when q = 2<sup>m</sup> × 5<sup>n</sup>, where m,n are non-negative integers.</li>
+<li><b>Irrational numbers in syllabus:</b> proofs involving √2, √3 and √5.</li>
+</ul>
+<div class="note"><b>Solved example:</b> 24 = 2³ × 3 and 36 = 2² × 3². Therefore HCF = 2² × 3 = 12 and LCM = 2³ × 3² = 72. Check: 12 × 72 = 24 × 36.</div>
+<p><b>One-shot recall:</b> HCF uses the smaller powers; LCM uses the larger powers. Reduce p/q to lowest terms before checking decimal termination.</p>
+<p><b>Board practice:</b> Find HCF and LCM by prime factorisation; test whether 13/3125 has a terminating decimal expansion; prove that √3 is irrational.</p>
+
+<h3>Chapter 2 – Polynomials</h3>
+<ul>
+<li>A quadratic polynomial is p(x) = ax² + bx + c, where a ≠ 0.</li>
+<li>If its zeroes are α and β, then <b>α + β = −b/a</b>.</li>
+<li><b>αβ = c/a</b>.</li>
+<li>A monic quadratic polynomial with zeroes α and β is <b>x² − (α + β)x + αβ</b>.</li>
+<li>The zeroes are the x-coordinates where the graph intersects or touches the x-axis.</li>
+</ul>
+<div class="note"><b>Solved example:</b> For x² − 5x + 6, a=1, b=−5, c=6. Sum of zeroes = 5 and product = 6. The factorisation is (x−2)(x−3), so the zeroes are 2 and 3.</div>
+<p><b>One-shot recall:</b> Sum = −b/a; product = c/a. To form a monic quadratic from two zeroes, use x² − (sum)x + product.</p>
+<p><b>Board practice:</b> Find the zeroes of a quadratic polynomial and verify the relationships; form a quadratic polynomial when the sum and product of zeroes are given.</p>
+
+<h3>Chapter 3 – Pair of Linear Equations in Two Variables</h3>
+<p>General form: a₁x + b₁y + c₁ = 0 and a₂x + b₂y + c₂ = 0.</p>
+<ul>
+<li><b>Unique solution:</b> a₁/a₂ ≠ b₁/b₂.</li>
+<li><b>No solution:</b> a₁/a₂ = b₁/b₂ ≠ c₁/c₂.</li>
+<li><b>Infinitely many solutions:</b> a₁/a₂ = b₁/b₂ = c₁/c₂.</li>
+<li>Methods in the chapter: graphical method, substitution method and elimination method.</li>
+</ul>
+<div class="note"><b>Solved example:</b> x + y = 7 and x − y = 1. Add the equations: 2x = 8, so x = 4. Substitute in x+y=7: y=3. Answer: (x,y)=(4,3).</div>
+<p><b>One-shot recall:</b> Different slopes give one intersection (unique solution); parallel distinct lines give no solution; the same line gives infinitely many solutions.</p>
+<p><b>Board practice:</b> Solve a pair by elimination or substitution; identify consistency using coefficient ratios; form equations from a simple word problem.</p>
+
+<h3>Chapter 4 – Quadratic Equations</h3>
+<ul>
+<li>Standard form: <b>ax² + bx + c = 0</b>, where a ≠ 0.</li>
+<li><b>Quadratic formula:</b> x = [−b ± √(b² − 4ac)]/(2a).</li>
+<li><b>Discriminant:</b> D = b² − 4ac.</li>
+<li>D &gt; 0: two distinct real roots; D = 0: two equal real roots; D &lt; 0: no real roots.</li>
+<li>For roots α and β: α + β = −b/a and αβ = c/a.</li>
+<li>Methods in the syllabus: factorisation and quadratic formula.</li>
+</ul>
+<div class="note"><b>Solved example:</b> x² − 5x + 6 = 0 ⇒ (x−2)(x−3)=0. Hence x=2 or x=3. Here D = (−5)² − 4(1)(6) = 1, so there are two distinct real roots.</div>
+<p><b>One-shot recall:</b> First write the equation in ax²+bx+c=0 form, identify a,b,c carefully, then calculate D or use the quadratic formula.</p>
+<p><b>Board practice:</b> Solve by factorisation; solve using the quadratic formula; determine the nature of roots from the discriminant; form and solve a real-life quadratic equation.</p>
+
+<h3>Chapter 5 – Arithmetic Progressions (AP)</h3>
+<ul>
+<li>An AP is a sequence in which the difference between consecutive terms is constant.</li>
+<li>First term = a; common difference = d; number of terms = n; last term = l.</li>
+<li><b>Common difference:</b> d = a₂ − a₁.</li>
+<li><b>nth term:</b> a<sub>n</sub> = a + (n−1)d.</li>
+<li><b>Last term:</b> l = a + (n−1)d.</li>
+<li><b>Sum of first n terms:</b> S<sub>n</sub> = n/2 [2a + (n−1)d] = n/2 (a+l).</li>
+<li><b>Arithmetic mean between two numbers x and y:</b> (x+y)/2.</li>
+</ul>
+<div class="note"><b>Solved example:</b> In 2, 5, 8, 11, …, a=2 and d=3. The 10th term is a₁₀=2+(10−1)×3=29.</div>
+<p><b>One-shot recall:</b> For an nth-term question use a+(n−1)d. For the sum use n/2[2a+(n−1)d], or n/2(a+l) when the last term is known.</p>
+<p><b>Board practice:</b> Find a specified term; find the number of terms or common difference; calculate the sum; solve an AP word problem.</p>
+
+<h3>Five-minute formula strip</h3>
+<div class="note">
+<b>Real Numbers:</b> HCF × LCM = product of two numbers.<br>
+<b>Polynomials:</b> α+β=−b/a; αβ=c/a.<br>
+<b>Linear Equations:</b> unique: a₁/a₂ ≠ b₁/b₂; none: a₁/a₂=b₁/b₂≠c₁/c₂; infinite: all three ratios equal.<br>
+<b>Quadratic:</b> x=[−b±√(b²−4ac)]/(2a); D=b²−4ac.<br>
+<b>AP:</b> aₙ=a+(n−1)d; Sₙ=n/2[2a+(n−1)d]=n/2(a+l).
+</div>
+<h3>Quick self-check before the quiz</h3>
+<ol>
+<li>Can you find HCF and LCM using prime factorisation?</li>
+<li>Can you use the sum and product of zeroes?</li>
+<li>Can you identify whether a pair of linear equations has one, no or infinitely many solutions?</li>
+<li>Can you solve a quadratic equation and interpret its discriminant?</li>
+<li>Can you find the nth term and sum of an AP?</li>
+</ol>
+<p class="muted"><b>Study order:</b> Read the formula strip → redo the five solved examples without looking → attempt the Mathematics questions in the Quiz section.</p>`},
 { id:"science",icon:"🧪",name:"Science",chapter:"Chemical Reactions and Equations",body:`<h2>Chemical Reactions and Equations</h2><p>A chemical reaction is a process in which one or more substances change into new substances with different properties.</p><h3>1. Writing equations</h3><p>Reactants are written on the left and products on the right. An arrow shows the direction of the reaction.</p><div class="note"><b>Example:</b> 2Mg + O₂ → 2MgO. Magnesium reacts with oxygen to form magnesium oxide.</div><h3>2. Why balance an equation?</h3><p>A chemical equation must be balanced because atoms are neither created nor destroyed in a chemical reaction. The number of atoms of each element must be equal on both sides.</p><h3>3. Common types</h3><ul><li>Combination: two or more reactants form one product.</li><li>Decomposition: one compound breaks into simpler substances.</li><li>Displacement: a more reactive element displaces a less reactive one.</li><li>Double displacement: ions are exchanged between compounds.</li><li>Oxidation and reduction: processes involving gain or loss of oxygen or hydrogen, or electron transfer.</li></ul><div class="note"><b>Study tip:</b> Practise balancing equations by changing coefficients, never the chemical formula subscripts.</div>`},
 { id:"sst",icon:"🌍",name:"Social Science",chapter:"Nationalism in India",body:`<h2>Nationalism in India</h2><p>After the First World War, many Indians opposed colonial policies and demanded self-government. Mahatma Gandhi introduced the idea of satyagraha as a method of non-violent resistance.</p><h3>1. The Rowlatt Act (1919)</h3><p>The Act allowed detention without trial. It caused widespread opposition.</p><h3>2. Jallianwala Bagh</h3><p>On 13 April 1919, people gathered at Jallianwala Bagh in Amritsar. General Dyer ordered troops to fire on the crowd. The event deeply shocked the country.</p><h3>3. Non-Cooperation Movement</h3><p>Launched in 1920, it encouraged people to surrender titles, boycott foreign goods and withdraw from colonial institutions. It was withdrawn in 1922 after the Chauri Chaura incident.</p><h3>4. Civil Disobedience Movement</h3><p>In 1930 Gandhi began the Salt March from Sabarmati Ashram to Dandi to challenge the British salt law.</p><div class="note"><b>Board preparation:</b> Learn causes, methods, participation of different social groups and the limits of the movements from your prescribed NCERT chapter.</div>`},
 { id:"english",icon:"📖",name:"English Language & Literature",chapter:"A Letter to God",body:`<h2>A Letter to God – Starter lesson</h2><p><b>Author:</b> Gregorio López y Fuentes.</p><p>The story centres on Lencho, a farmer whose crop is destroyed by a hailstorm. He has strong faith and writes a letter to God asking for money to help his family.</p><h3>Key ideas</h3><ul><li>Faith and hope during hardship.</li><li>Kindness and generosity of the post office employees.</li><li>Irony: Lencho trusts God completely but misunderstands the people who help him.</li></ul><h3>Vocabulary</h3><ul><li><b>Hailstones:</b> balls of ice that fall from clouds.</li><li><b>Intimately:</b> closely or in detail.</li><li><b>Plague:</b> something that causes great trouble.</li></ul><div class="note"><b>Practice:</b> Explain how the postmaster helps Lencho and why Lencho calls the employees “a bunch of crooks”. Write in your own words.</div>`},
@@ -84,8 +168,20 @@ const questions=[
 {q:"Who wrote 'A Letter to God'?",o:["Ruskin Bond","G.L. Fuentes","R.K. Narayan","Mulk Raj Anand"],a:1,e:"The story is by Gregorio López y Fuentes."},
 {q:"सूरदास किस भक्ति धारा के प्रमुख कवि हैं?",o:["रामभक्ति","कृष्णभक्ति","सूफी","ज्ञानमार्ग"],a:1,e:"सूरदास कृष्णभक्ति शाखा के प्रमुख कवि हैं।"},
 {q:"LibreOffice Writer is mainly used for:",o:["Word processing","Video editing","Web hosting","Database server administration"],a:0,e:"Writer is a word-processing application."}
+,
+{q:"Using prime factorisation, the HCF of 24 and 36 is:",o:["6","12","18","72"],a:1,e:"24=2³×3 and 36=2²×3². HCF=2²×3=12."},
+{q:"For x² − 7x + 10, the sum of zeroes is:",o:["−7","7","10","−10"],a:1,e:"For ax²+bx+c, sum of zeroes is −b/a. Here it is 7."},
+{q:"A pair of linear equations has a unique solution when:",o:["a₁/a₂ = b₁/b₂","a₁/a₂ ≠ b₁/b₂","a₁/a₂ = b₁/b₂ ≠ c₁/c₂","All three ratios are equal"],a:1,e:"Unequal coefficient ratios for x and y give intersecting lines and one solution."},
+{q:"Solve: x + y = 7 and x − y = 1.",o:["x=3, y=4","x=4, y=3","x=5, y=2","x=2, y=5"],a:1,e:"Adding gives 2x=8, so x=4; then y=3."},
+{q:"The discriminant of x² − 6x + 9 = 0 is:",o:["36","−36","0","9"],a:2,e:"D=b²−4ac=36−36=0. The roots are equal and real."},
+{q:"If the discriminant of a quadratic equation is negative, it has:",o:["Two distinct real roots","Two equal real roots","No real roots","One positive real root"],a:2,e:"A negative discriminant means the quadratic equation has no real roots."},
+{q:"The 12th term of the AP 4, 7, 10, 13, … is:",o:["34","37","40","43"],a:1,e:"a=4, d=3. a₁₂=4+(12−1)×3=37."},
+{q:"The sum of the first 10 natural numbers is:",o:["45","50","55","60"],a:2,e:"S₁₀=10/2×(1+10)=55."},
+{q:"If the zeroes of a monic quadratic are 2 and 5, the polynomial is:",o:["x²+7x+10","x²−7x+10","x²−3x+10","x²+3x−10"],a:1,e:"Polynomial=x²−(sum)x+product=x²−7x+10."},
+{q:"For the rational number 7/40 in lowest terms, its decimal expansion is:",o:["Terminating","Non-terminating recurring","Non-terminating non-recurring","An integer"],a:0,e:"40=2³×5. The denominator has only prime factors 2 and 5, so the decimal terminates."}
 ];
 let progress=JSON.parse(localStorage.getItem("ss_progress")||'{"done":[],"attempts":0,"best":0}');
+if(!progress.quizVersion){progress.attempts=0;progress.best=0;progress.quizVersion=2;}
 function save(){localStorage.setItem("ss_progress",JSON.stringify(progress))}
 function showPage(id){document.querySelectorAll(".page").forEach(p=>p.classList.add("hidden"));document.getElementById(id).classList.remove("hidden");document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));if(id==="progress")renderProgress();window.scrollTo(0,0)}
 document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
