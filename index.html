@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#173b72">
-<title>StudySaathi V12.1 | Class 10 CBSE</title>
+<title>StudySaathi V12.2 | Class 10 CBSE</title>
 <style>
 :root{--navy:#173b72;--blue:#2864c5;--bg:#f4f7fc;--ink:#17243a;--muted:#64748b;--line:#e1e8f2;--white:#fff;--green:#16865b}
 *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
@@ -143,11 +143,41 @@ footer{max-width:1120px;margin:30px auto 0;padding:24px 18px 32px;border-top:1px
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
+
+/* V12.2: calmer reading layout and focused practice */
+.lesson{max-width:920px}
+.lesson .lesson-intro{padding:15px 17px;margin:15px 0 20px;border-radius:15px;background:linear-gradient(120deg,#edf4ff,#f8faff);border:1px solid #dfe9fb;color:#385174}
+.lesson-toc{display:flex;flex-wrap:wrap;gap:8px;padding:13px;margin:16px 0 22px;background:#f8faff;border:1px solid #e5ebf6;border-radius:15px}
+.lesson-toc a{display:inline-block;padding:7px 11px;border-radius:9px;background:#fff;border:1px solid #e2e9f5;text-decoration:none;font-size:12px;font-weight:700;color:#31558f}
+.lesson-toc a:hover{background:#eaf1ff;border-color:#c7d7f6}
+.lesson h2{margin:26px 0 12px;padding:12px 15px;border:0;border-radius:13px;background:#edf3ff;color:#1c4384;font-size:20px}
+.lesson h3{margin:25px 0 12px;padding:12px 14px;border-left:4px solid #4778e8;border-radius:0 12px 12px 0;background:#f6f8fd;color:#1c355c;font-size:17px}
+.lesson p{margin:11px 0;line-height:1.78}
+.lesson ul,.lesson ol{padding:13px 18px 13px 34px;margin:12px 0;background:#fbfcff;border:1px solid #edf0f6;border-radius:13px}
+.lesson li{padding:4px 0;line-height:1.7}
+.lesson .note{margin:16px 0}
+.lesson .lesson-actions{display:flex;gap:9px;flex-wrap:wrap;padding:16px 0 2px;margin-top:24px;border-top:1px solid #e8edf5}
+.quiz-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;padding:16px;background:#f7f9fe;border:1px solid #e5ebf6;border-radius:16px;margin-bottom:18px}
+.quiz-controls label{display:grid;gap:6px;font-size:13px;font-weight:800;color:#385174}
+.quiz-controls select{width:100%;padding:11px 12px;border:1px solid #dce4f0;border-radius:11px;background:white;color:#17243a;font:inherit}
+.quiz-summary{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0 15px}
+.quiz-question-card{padding:16px;margin:13px 0;border:1px solid #e7edf6;border-radius:16px;background:#fff;box-shadow:0 4px 14px rgba(20,42,82,.035)}
+.quiz-question-card .q-number{font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#5874a3}
+.quiz-question-card .q-text{display:block;margin:5px 0 12px;font-size:15px;line-height:1.55;color:#182f55}
+.quiz-question-card label{display:flex;align-items:flex-start;gap:9px;padding:10px 11px;margin:7px 0;border:1px solid #edf0f6;border-radius:11px;background:#fbfcff;cursor:pointer}
+.quiz-question-card label:has(input:checked){border-color:#8ba9ed;background:#eef4ff}
+.quiz-question-card input{margin-top:4px;accent-color:#3567e8}
+.quiz-topline{height:8px;background:#e8edf6;border-radius:20px;overflow:hidden;margin:10px 0 18px}
+.quiz-topline span{display:block;height:100%;background:linear-gradient(90deg,#3567e8,#6e91f1);border-radius:20px;width:0}
+.quiz-actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.quiz-result-card{padding:16px;border-radius:14px;background:#effaf5;border:1px solid #cdebdc;color:#176246;margin-top:15px}
+@media(max-width:520px){.quiz-question-card{padding:13px}.lesson-toc{gap:6px}.lesson-toc a{font-size:11px}}
+
 </style>
 </head>
 <body>
 <header>
- <div class="top"><div><div class="brand">📘 StudySaathi</div><div class="tag">Learn • Practise • Improve | Class 10 CBSE</div></div><div class="tag">V12.1 • Premium Edition • Science updated • Academic session 2026–27</div></div>
+ <div class="top"><div><div class="brand">📘 StudySaathi</div><div class="tag">Learn • Practise • Improve | Class 10 CBSE</div></div><div class="tag">V12.2 • Student-friendly learning • Academic session 2026–27</div></div>
  <nav aria-label="Main navigation">
   <button class="active" data-page="home">Home</button><button data-page="subjects">Subjects</button><button data-page="saved">★ Saved</button><button data-page="planner">Study Plan</button><button data-page="quiz">Quiz</button><button data-page="progress">My Progress</button>
  </nav>
@@ -170,7 +200,7 @@ footer{max-width:1120px;margin:30px auto 0;padding:24px 18px 32px;border-top:1px
 <section id="saved" class="page hidden"><div class="hero"><h1>Saved lessons</h1><p class="muted">Bookmark important study packs here for quick revision. Saved items stay on this device.</p></div><div id="savedGrid" class="grid"></div></section>
 <section id="planner" class="page hidden"><div class="hero"><h1>Daily Study Plan</h1><p class="muted">Choose three realistic tasks for today. Your ticks are saved on this device and reset for a new date.</p></div><div class="panel"><h3 id="plannerDate"></h3><p class="muted">A simple plan is better than an overloaded timetable. Take breaks and leave time for schoolwork.</p><div id="plannerTasks"></div><p id="plannerSummary" aria-live="polite"></p><button onclick="clearTodayPlan()">Clear today's ticks</button></div></section>
 <section id="quiz" class="page hidden">
- <div class="hero"><h1>Quick Practice Quiz</h1><p class="muted">Mixed-subject practice across all six subjects, including Mathematics, Science, Social Science, English and Hindi. Choose an answer and check the explanations.</p></div>
+ <div class="hero"><span class="pill">Practice at your pace</span><h1>Smart Practice Zone</h1><p class="muted">Choose one subject and practise a short set. Questions are no longer forced into one long mixed test. You can still choose mixed revision whenever you want.</p></div>
  <div class="panel" id="quizContent"></div>
 </section>
 <section id="progress" class="page hidden">
@@ -1090,22 +1120,37 @@ const questions=[
 ];
 let progress=JSON.parse(localStorage.getItem("ss_progress")||'{"done":[],"attempts":0,"best":0,"quizVersion":8}');
 if(!Array.isArray(progress.done))progress.done=[];
-if(progress.quizVersion!==9){progress.attempts=0;progress.best=0;progress.quizVersion=9;}
+if(progress.quizVersion!==10){progress.practiceBest=0;progress.quizVersion=10;save()}
 let bookmarks=JSON.parse(localStorage.getItem("ss_bookmarks")||'[]');
 function save(){localStorage.setItem("ss_progress",JSON.stringify(progress))}
 function saveBookmarks(){localStorage.setItem("ss_bookmarks",JSON.stringify(bookmarks))}
 function showPage(id){document.querySelectorAll(".page").forEach(p=>p.classList.add("hidden"));document.getElementById(id).classList.remove("hidden");document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));if(id==="progress")renderProgress();if(id==="saved")renderSaved();if(id==="planner")renderPlanner();window.scrollTo(0,0)}
 document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
 function renderSubjects(){const q=(document.getElementById("subjectSearch")?.value||"").trim().toLowerCase();const found=lessons.filter(l=>(l.name+" "+l.chapter+" "+l.body.replace(/<[^>]*>/g," ")).toLowerCase().includes(q));document.getElementById("subjectGrid").innerHTML=found.length?found.map(l=>`<div class="card"><div class="subject-icon">${l.icon}</div><h3>${l.name}</h3><p class="muted">Study pack: ${l.chapter}</p><button onclick="openLesson('${l.id}')">Open lesson →</button>${bookmarks.includes(l.id)?'<span class="pill saved-mark">★ Saved</span>':''}</div>`).join(""):'<div class="empty-state">No matching subject or lesson found. Try another keyword.</div>'}
-function openLesson(id){const l=lessons.find(x=>x.id===id);const saved=bookmarks.includes(id);document.getElementById("lessonContent").innerHTML=`<span class="pill">${l.name}</span>${l.body}<button class="primary" onclick="markDone('${id}')">Mark lesson complete ✓</button> <button class="${saved?'saved-mark':''}" onclick="toggleBookmark('${id}')">${saved?'★ Remove bookmark':'☆ Save for revision'}</button> <button onclick="showPage('subjects')">Back to subjects</button>`;showPage("lesson")}
+function buildLessonNavigation(body){const holder=document.createElement("div");holder.innerHTML=body;const headings=[...holder.querySelectorAll("h2,h3")];if(!headings.length)return {toc:"",body:holder.innerHTML};const links=headings.map((h,i)=>{if(!h.id)h.id="study-topic-"+i;return `<a href="#${h.id}">${h.textContent.trim()}</a>`}).join("");return {toc:`<div class="lesson-toc" aria-label="Chapter topics">${links}</div>`,body:holder.innerHTML}}
+function openLesson(id){const l=lessons.find(x=>x.id===id);const saved=bookmarks.includes(id);const nav=buildLessonNavigation(l.body);document.getElementById("lessonContent").innerHTML=`<span class="pill">${l.name}</span><div class="lesson-intro"><b>Your study space</b><br>Read one topic at a time. Use the topic shortcuts to jump around, and save this study pack for revision.</div>${nav.toc}<div class="lesson-reading">${nav.body}</div><div class="lesson-actions"><button class="primary" onclick="markDone('${id}')">Mark lesson complete ✓</button><button class="${saved?'saved-mark':''}" onclick="toggleBookmark('${id}')">${saved?'★ Remove bookmark':'☆ Save for revision'}</button><button onclick="showPage('subjects')">← Back to subjects</button></div>`;showPage("lesson")}
 function markDone(id){if(!progress.done.includes(id))progress.done.push(id);save();renderProgress();alert("Lesson marked complete!")}
 function toggleBookmark(id){bookmarks=bookmarks.includes(id)?bookmarks.filter(x=>x!==id):[...bookmarks,id];saveBookmarks();openLesson(id);renderSubjects()}
 function renderSaved(){const list=lessons.filter(l=>bookmarks.includes(l.id));document.getElementById("savedGrid").innerHTML=list.length?list.map(l=>`<div class="card"><div class="subject-icon">${l.icon}</div><h3>${l.name}</h3><p class="muted">${l.chapter}</p><button class="primary" onclick="openLesson('${l.id}')">Revise now →</button><button onclick="toggleBookmark('${l.id}')">Remove</button></div>`).join(""):'<div class="empty-state">No saved lessons yet. Open any subject and tap “Save for revision”.</div>'}
-function renderQuiz(){document.getElementById("quizContent").innerHTML=questions.map((q,i)=>`<div class="question"><b>${i+1}. ${q.q}</b>${q.o.map((v,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${v}</label>`).join("")}<div id="f${i}" class="feedback"></div></div>`).join("")+`<button class="primary" onclick="checkQuiz()">Check answers</button><p id="quizResult" aria-live="polite"></p>`}
-function checkQuiz(){let score=0;questions.forEach((q,i)=>{let s=document.querySelector(`input[name="q${i}"]:checked`);let f=document.getElementById("f"+i);if(s&&Number(s.value)===q.a){score++;f.className="feedback correct";f.textContent="Correct! "+q.e}else{f.className="feedback wrong";f.textContent="Correct answer: "+q.o[q.a]+". "+q.e}});progress.attempts++;progress.best=Math.max(progress.best,score);save();document.getElementById("quizResult").textContent=`You scored ${score}/${questions.length}. Best score: ${progress.best}/${questions.length}.`;renderProgress()}
-function renderProgress(){document.getElementById("completedCount").textContent=`${progress.done.length} of ${lessons.length} lessons`;document.getElementById("progressFill").style.width=(progress.done.length/lessons.length*100)+"%";document.getElementById("scoreText").textContent=progress.attempts?`Quiz attempts: ${progress.attempts} • Best score: ${progress.best}/${questions.length}`:"No quiz attempt yet.";document.getElementById("studentName").value=localStorage.getItem("ss_name")||""}
+const quizGroups=[
+{id:"mixed",name:"Mixed revision",start:0,end:158},
+{id:"math",name:"Mathematics Standard",start:6,end:34},
+{id:"science",name:"Science",start:34,end:62},
+{id:"sst",name:"Social Science",start:62,end:82},
+{id:"english",name:"English Language & Literature",start:82,end:106},
+{id:"hindi",name:"Hindi Course A",start:106,end:130},
+{id:"it",name:"Information Technology (402)",start:130,end:158}
+];
+let activeQuizQuestions=[];
+function shuffleList(items){const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function startPractice(){const group=quizGroups.find(g=>g.id===document.getElementById("quizSubject").value)||quizGroups[0];const size=document.getElementById("quizSize").value;let chosen=questions.map((q,i)=>({...q,originalIndex:i})).slice(group.start,group.end);if(size!=="all")chosen=shuffleList(chosen).slice(0,Number(size));activeQuizQuestions=chosen;renderActivePractice(group.name)}
+function renderQuiz(){document.getElementById("quizContent").innerHTML=`<div class="quiz-controls"><label>Choose subject<select id="quizSubject"><option value="mixed">Mixed revision (all subjects)</option><option value="math">Mathematics Standard</option><option value="science">Science</option><option value="sst">Social Science</option><option value="english">English Language & Literature</option><option value="hindi">Hindi Course A</option><option value="it">Information Technology (402)</option></select></label><label>Questions in this round<select id="quizSize"><option value="5">5 questions · Quick round</option><option value="10" selected>10 questions · Focus round</option><option value="all">All available questions</option></select></label><div style="align-self:end"><button class="primary" onclick="startPractice()">Start practice →</button></div></div><div id="practiceArea"><div class="empty-state">Choose a subject and a short question set, then tap <b>Start practice</b>. You can change subjects any time.</div></div>`;startPractice()}
+function renderActivePractice(subjectName){const area=document.getElementById("practiceArea");if(!area)return;area.innerHTML=`<div class="quiz-summary"><div><span class="pill">${subjectName}</span><p class="muted" style="margin:7px 0 0">${activeQuizQuestions.length} questions · Take your time</p></div><b id="answeredCount">0/${activeQuizQuestions.length} answered</b></div><div class="quiz-topline"><span id="quizProgressFill"></span></div>`+activeQuizQuestions.map((q,i)=>`<div class="quiz-question-card"><div class="q-number">Question ${i+1} of ${activeQuizQuestions.length}</div><b class="q-text">${q.q}</b>${q.o.map((v,j)=>`<label><input type="radio" name="practice${i}" value="${j}" onchange="updatePracticeProgress()"><span>${v}</span></label>`).join("")}<div id="practiceFeedback${i}" class="feedback" aria-live="polite"></div></div>`).join("")+`<div class="quiz-actions"><button class="primary" onclick="checkPractice()">Check this round ✓</button><button onclick="startPractice()">New questions ↻</button></div><div id="practiceResult" aria-live="polite"></div>`;updatePracticeProgress()}
+function updatePracticeProgress(){const total=activeQuizQuestions.length;const answered=activeQuizQuestions.filter((q,i)=>document.querySelector(`input[name="practice${i}"]:checked`)).length;const count=document.getElementById("answeredCount");const fill=document.getElementById("quizProgressFill");if(count)count.textContent=`${answered}/${total} answered`;if(fill)fill.style.width=(total?answered/total*100:0)+"%"}
+function checkPractice(){let score=0;activeQuizQuestions.forEach((q,i)=>{const selected=document.querySelector(`input[name="practice${i}"]:checked`);const feedback=document.getElementById("practiceFeedback"+i);const labels=document.querySelectorAll(`input[name="practice${i}"]`);labels.forEach(x=>x.disabled=true);if(selected&&Number(selected.value)===q.a){score++;feedback.className="feedback correct";feedback.textContent="✓ Correct. "+q.e}else{feedback.className="feedback wrong";feedback.textContent="Correct answer: "+q.o[q.a]+". "+q.e}});progress.attempts++;progress.practiceBest=Math.max(progress.practiceBest||0,score);save();const result=document.getElementById("practiceResult");result.className="quiz-result-card";result.innerHTML=`<b>Round complete: ${score}/${activeQuizQuestions.length}</b><p>${score===activeQuizQuestions.length?"Excellent work! You got every answer right.":score>=activeQuizQuestions.length/2?"Good effort. Read the explanations for the questions you missed.":"Keep practising. Review the explanations and try another short round."}</p><button class="primary" onclick="startPractice()">Try another round →</button>`;renderProgress()}
+function renderProgress(){document.getElementById("completedCount").textContent=`${progress.done.length} of ${lessons.length} lessons`;document.getElementById("progressFill").style.width=(progress.done.length/lessons.length*100)+"%";document.getElementById("scoreText").textContent=progress.attempts?`Practice rounds completed: ${progress.attempts} • Best short-round score: ${progress.practiceBest||0}`:"No quiz attempt yet.";document.getElementById("studentName").value=localStorage.getItem("ss_name")||""}
 function saveName(){let n=document.getElementById("studentName").value.trim();localStorage.setItem("ss_name",n);document.getElementById("nameStatus").textContent=n?"Name saved on this device.":"Name cleared."}
-function resetProgress(){if(confirm("Reset lesson and quiz progress on this device?")){progress={done:[],attempts:0,best:0,quizVersion:9};save();renderProgress()}}
+function resetProgress(){if(confirm("Reset lesson and quiz progress on this device?")){progress={done:[],attempts:0,best:0,practiceBest:0,quizVersion:10};save();renderProgress()}}
 const todayKey=()=>new Date().toLocaleDateString("en-CA");
 const defaultTasks=["Revise one chapter from today's school subjects","Practise 10 questions or one written answer","Spend 10 minutes reviewing mistakes and key points"];
 function getTodayPlan(){return JSON.parse(localStorage.getItem("ss_plan_"+todayKey())||'[false,false,false]')}
